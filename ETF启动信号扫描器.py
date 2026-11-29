@@ -621,6 +621,7 @@ def generate_dashboard(results, output_path=None):
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ETF启动信号扫描看板</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1"></script>
 <style>
 :root{--bg:#0b1220;--card:#151f32;--card2:#1b2940;--line:#26354f;--txt:#e8eef8;--sub:#93a4bd;
