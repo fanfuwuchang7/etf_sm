@@ -669,7 +669,42 @@ tbody tr.main-row:hover{background:#1b2940}
 .dim{display:inline-block;margin:4px 14px 4px 0}
 .dim b{color:#cfe0f7}
 footer{color:var(--sub);font-size:12px;text-align:center;margin-top:18px}
-@media(max-width:768px){.charts{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){
+  body{padding:10px}
+  header{padding:16px;align-items:flex-start}
+  header h1{font-size:18px}
+  .charts{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,1fr);gap:10px}
+  .kpi{padding:14px}
+  .kpi .value{font-size:24px}
+  .table-card{padding:12px}
+  .table-head{flex-direction:column;align-items:stretch}
+  .filters{justify-content:space-between}
+  .filters select,.filters input{flex:1;min-width:0;font-size:12px}
+  table,thead,tbody,tr,th,td{display:block;width:100%;box-sizing:border-box}
+  thead{display:none}
+  tbody tr.main-row{
+    background:var(--card2);border:1px solid var(--line);border-radius:10px;
+    margin-bottom:8px;padding:10px 12px;
+  }
+  tbody td{
+    border:none;padding:3px 0;white-space:normal;
+    display:flex;justify-content:space-between;align-items:center;gap:10px;
+  }
+  tbody td::before{content:attr(data-label);flex:0 0 46px;color:var(--sub);font-size:11px}
+  tbody td.name-cell{
+    font-weight:600;font-size:13px;border-bottom:1px solid var(--line);
+    padding-bottom:6px;margin-bottom:4px;
+  }
+  tbody td.name-cell::before{display:none}
+  tbody td.signal-cell{display:none}
+  tbody tr.detail-row{
+    background:#111b2d;border:1px solid var(--line);border-radius:10px;
+    margin:-8px 0 8px;padding:12px;
+  }
+  tbody tr.detail-row td{display:block;padding:0}
+  tbody tr.detail-row td::before{display:none}
+}
 </style>
 </head>
 <body>
@@ -847,11 +882,16 @@ function renderTable(){
       (r.warnings&&r.warnings.length?'<div style="margin-top:6px;color:#fbbf24">⚠ '+esc(r.warnings.join(' | '))+'</div>':'')+
       '<div style="margin-top:8px">'+signals(r)+'</div>';
     return '<tr class="main-row" onclick="toggle('+i+')">'+
-      '<td>'+esc(r.code)+'</td><td>'+esc(r.name)+'</td><td>'+tag(r._g,cls)+'</td>'+
-      '<td><b>'+(+r.total_score||0)+'</b></td><td>'+(+r.quality_score||0)+'</td>'+
-      '<td>'+(+r.price||0).toFixed(3)+'</td><td class="'+cs+'">'+(ch>=0?'+':'')+ch.toFixed(2)+'%</td>'+
-      '<td>'+(+r.ratio||0).toFixed(2)+'</td><td>'+tag(r._c,ccls)+'</td>'+
-      '<td>'+esc(((r.trend&&r.trend.detail)||[]).concat((r.volume&&r.volume.detail)||[]).slice(0,2).join('、'))+'</td></tr>'+
+      '<td data-label="代码">'+esc(r.code)+'</td>'+
+      '<td data-label="名称" class="name-cell">'+esc(r.name)+'</td>'+
+      '<td data-label="状态">'+tag(r._g,cls)+'</td>'+
+      '<td data-label="总分"><b>'+(+r.total_score||0)+'</b></td>'+
+      '<td data-label="质量">'+(+r.quality_score||0)+'</td>'+
+      '<td data-label="价格">'+(+r.price||0).toFixed(3)+'</td>'+
+      '<td data-label="涨幅" class="'+cs+'">'+(ch>=0?'+':'')+ch.toFixed(2)+'%</td>'+
+      '<td data-label="量比">'+(+r.ratio||0).toFixed(2)+'</td>'+
+      '<td data-label="确认">'+tag(r._c,ccls)+'</td>'+
+      '<td data-label="信号" class="signal-cell">'+esc(((r.trend&&r.trend.detail)||[]).concat((r.volume&&r.volume.detail)||[]).slice(0,2).join('、'))+'</td></tr>'+
       '<tr class="detail-row" id="d'+i+'" style="display:none"><td colspan="10">'+detail+'</td></tr>';
   }).join('');
 }
