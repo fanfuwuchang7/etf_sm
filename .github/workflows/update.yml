@@ -1,0 +1,51 @@
+name: 每日更新ETF看板
+
+on:
+  schedule:
+    # UTC 07:10 = 北京时间 15:10（A股收盘后），周一至周五
+    - cron: '10 7 * * 1-5'
+  workflow_dispatch:   # 支持手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: etf-dashboard-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+      PYTHONIOENCODING: utf-8
+
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 扫描 484 只 ETF 并生成看板
+        run: |
+          python "ETF启动信号扫描器.py" \
+            --dashboard \
+            --json scan_result.json \
+            --workers 8 \
+            --load-history \
+            --save-history
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/ scan_result.json etf_cache/history_scores.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "auto: 更新ETF看板 $(date +'%Y-%m-%d %H:%M')"
+            git push
+          fi
