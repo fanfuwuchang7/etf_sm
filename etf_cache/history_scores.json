@@ -105,6 +105,17 @@
         "ratio": 0.75
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.736,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 0
     }
   },
   "sh511820": {
@@ -209,6 +220,17 @@
         "ratio": 0.08
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.004,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.06
+      },
+      "quality_score": 2
     }
   },
   "sh589800": {
@@ -316,6 +338,17 @@
         "ratio": 1.05
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.244,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 1
     }
   },
   "sh562320": {
@@ -424,6 +457,17 @@
         "ratio": 0.85
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.365,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.62
+      },
+      "quality_score": 0
     }
   },
   "sh515450": {
@@ -529,6 +573,17 @@
         "ratio": 0.89
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.519,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.95
+      },
+      "quality_score": 2
     }
   },
   "sh512750": {
@@ -633,6 +688,17 @@
         "ratio": 1.26
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.493,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.89
+      },
+      "quality_score": 0
     }
   },
   "sh561500": {
@@ -733,6 +799,17 @@
         "ratio": 1.1
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.675,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 3
     }
   },
   "sh515200": {
@@ -829,6 +906,17 @@
         "ratio": 1.02
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.986,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.42
+      },
+      "quality_score": 1
     }
   },
   "sh510500": {
@@ -934,6 +1022,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 6.533,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 1
     }
   },
   "sh510050": {
@@ -1035,6 +1134,17 @@
         "ratio": 0.47
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.87,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 4
     }
   },
   "sh561200": {
@@ -1147,6 +1257,17 @@
         "ratio": 1.27
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.264,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.11
+      },
+      "quality_score": 3
     }
   },
   "sz159915": {
@@ -1253,6 +1374,17 @@
         "ratio": 0.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 2.338,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.06
+      },
+      "quality_score": 1
     }
   },
   "sh512160": {
@@ -1362,6 +1494,17 @@
         "ratio": 1.18
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.319,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 3
     }
   },
   "sz159901": {
@@ -1468,6 +1611,17 @@
         "ratio": 0.96
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 2.701,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 1
     }
   },
   "sz159961": {
@@ -1578,6 +1732,17 @@
         "ratio": 1.19
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.672,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.34
+      },
+      "quality_score": 3
     }
   },
   "sh510020": {
@@ -1679,6 +1844,21 @@
         "ratio": 0.79
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 3.796,
+      "total_score": 5,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比6.9x",
+          "显著放量",
+          "⚠️爆量冲高"
+        ],
+        "ratio": 6.86
+      },
+      "quality_score": 1
     }
   },
   "sz159996": {
@@ -1780,6 +1960,17 @@
         "ratio": 0.89
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.446,
+      "total_score": 9,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.41
+      },
+      "quality_score": 3
     }
   },
   "sz159623": {
@@ -1888,6 +2079,17 @@
         "ratio": 0.4
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.853,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.36
+      },
+      "quality_score": 1
     }
   },
   "sh588320": {
@@ -1994,6 +2196,17 @@
         "ratio": 0.91
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.187,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 3
     }
   },
   "sh511880": {
@@ -2097,6 +2310,17 @@
         "ratio": 0.99
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 101.055,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.07
+      },
+      "quality_score": -1
     }
   },
   "sh511900": {
@@ -2202,6 +2426,17 @@
         "ratio": 1.45
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.004,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 2
     }
   },
   "sh511600": {
@@ -2311,6 +2546,17 @@
         "ratio": 0.54
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 100.003,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.16
+      },
+      "quality_score": 1
     }
   },
   "sz159973": {
@@ -2410,6 +2656,17 @@
         "ratio": 0.94
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.436,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.22
+      },
+      "quality_score": 3
     }
   },
   "sh516980": {
@@ -2507,6 +2764,17 @@
         "ratio": 0.95
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.953,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 3
     }
   },
   "sh510300": {
@@ -2614,6 +2882,17 @@
         "ratio": 0.44
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 4.067,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 1
     }
   },
   "sh510180": {
@@ -2715,6 +2994,17 @@
         "ratio": 0.85
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 3.688,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.39
+      },
+      "quality_score": 3
     }
   },
   "sh563080": {
@@ -2823,6 +3113,17 @@
         "ratio": 0.81
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.23,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.25
+      },
+      "quality_score": 1
     }
   },
   "sh512550": {
@@ -2924,6 +3225,17 @@
         "ratio": 1.3
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.582,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.03
+      },
+      "quality_score": 3
     }
   },
   "sh588220": {
@@ -3027,6 +3339,17 @@
         "ratio": 1.12
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.316,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 1
     }
   },
   "sz159783": {
@@ -3131,6 +3454,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.89
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.743,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
       },
       "quality_score": 1
     }
@@ -3238,6 +3572,17 @@
         "ratio": 1.2
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.467,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.73
+      },
+      "quality_score": 3
     }
   },
   "sz159676": {
@@ -3344,6 +3689,17 @@
         "ratio": 0.82
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.115,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 1
     }
   },
   "sh516830": {
@@ -3447,6 +3803,17 @@
         "ratio": 0.62
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.917,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 3
     }
   },
   "sh563590": {
@@ -3548,6 +3915,17 @@
         "ratio": 0.82
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.058,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.47
+      },
+      "quality_score": 4
     }
   },
   "sz159131": {
@@ -3654,6 +4032,17 @@
         "ratio": 1.03
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.683,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": 1
     }
   },
   "sh513290": {
@@ -3759,6 +4148,17 @@
         "ratio": 0.7
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.913,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
+      },
+      "quality_score": 2
     }
   },
   "sz159502": {
@@ -3871,6 +4271,17 @@
         "ratio": 0.85
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.56,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.44
+      },
+      "quality_score": 1
     }
   },
   "sz159819": {
@@ -3975,6 +4386,17 @@
         "ratio": 1.03
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.354,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.98
+      },
+      "quality_score": 1
     }
   },
   "sh560500": {
@@ -4095,6 +4517,21 @@
         "ratio": 2.43
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.24,
+      "total_score": 8,
+      "volume": {
+        "score": 3,
+        "detail": [
+          "量比2.1x",
+          "显著放量",
+          "连续放量"
+        ],
+        "ratio": 2.06
+      },
+      "quality_score": 3
     }
   },
   "sz159207": {
@@ -4203,6 +4640,19 @@
         "ratio": 0.86
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.239,
+      "total_score": 10,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.58
+      },
+      "quality_score": 3
     }
   },
   "sh516820": {
@@ -4306,6 +4756,17 @@
         "ratio": 1.02
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.351,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 2
     }
   },
   "sz159814": {
@@ -4412,6 +4873,20 @@
         "ratio": 1.39
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.462,
+      "total_score": 5,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.5x",
+          "连续放量"
+        ],
+        "ratio": 1.53
+      },
+      "quality_score": 1
     }
   },
   "sh520580": {
@@ -4511,6 +4986,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.79
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.927,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.46
       },
       "quality_score": 2
     }
@@ -4623,6 +5109,17 @@
         "ratio": 1.11
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.542,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.31
+      },
+      "quality_score": 1
     }
   },
   "sh517950": {
@@ -4730,6 +5227,17 @@
         "ratio": 1.93
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.949,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.21
+      },
+      "quality_score": 1
     }
   },
   "sh510230": {
@@ -4820,6 +5328,17 @@
         "ratio": 0.97
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.373,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 2
     }
   },
   "sh515300": {
@@ -4921,6 +5440,17 @@
         "ratio": 0.65
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.421,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.0
+      },
+      "quality_score": 2
     }
   },
   "sh563010": {
@@ -5026,6 +5556,17 @@
         "ratio": 0.87
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.864,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.95
+      },
+      "quality_score": 1
     }
   },
   "sh512000": {
@@ -5118,6 +5659,17 @@
         "ratio": 0.7
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.462,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
+      },
+      "quality_score": 3
     }
   },
   "sz159965": {
@@ -5210,6 +5762,17 @@
         "ratio": 1.76
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.649,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.51
+      },
+      "quality_score": 4
     }
   },
   "sh563960": {
@@ -5300,6 +5863,17 @@
         "ratio": 1.02
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.938,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.33
+      },
+      "quality_score": 0
     }
   },
   "sh510200": {
@@ -5397,6 +5971,17 @@
         "ratio": 1.03
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.041,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.46
+      },
+      "quality_score": 1
     }
   },
   "sh512070": {
@@ -5487,6 +6072,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.55
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.747,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
       },
       "quality_score": -1
     }
@@ -5586,6 +6182,17 @@
         "ratio": 0.64
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.801,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.37
+      },
+      "quality_score": 3
     }
   },
   "sz159338": {
@@ -5687,6 +6294,17 @@
         "ratio": 0.92
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.03,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.99
+      },
+      "quality_score": 3
     }
   },
   "sh560050": {
@@ -5791,6 +6409,17 @@
         "ratio": 1.02
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.921,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.84
+      },
+      "quality_score": 3
     }
   },
   "sh512090": {
@@ -5892,6 +6521,17 @@
         "ratio": 1.09
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.726,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.87
+      },
+      "quality_score": 1
     }
   },
   "sh562000": {
@@ -5993,6 +6633,17 @@
         "ratio": 0.62
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.519,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.91
+      },
+      "quality_score": 1
     }
   },
   "sz159287": {
@@ -6101,6 +6752,17 @@
         "ratio": 0.46
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.829,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.87
+      },
+      "quality_score": 3
     }
   },
   "sh588000": {
@@ -6204,6 +6866,17 @@
         "ratio": 1.14
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.427,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.87
+      },
+      "quality_score": 1
     }
   },
   "sz159289": {
@@ -6311,6 +6984,17 @@
         "ratio": 0.51
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.81,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.6
+      },
+      "quality_score": 3
     }
   },
   "sh588500": {
@@ -6428,6 +7112,17 @@
         "ratio": 1.26
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.793,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 1
     }
   },
   "sh588550": {
@@ -6535,6 +7230,17 @@
         "ratio": 1.0
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.005,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.63
+      },
+      "quality_score": 1
     }
   },
   "sh561680": {
@@ -6638,6 +7344,17 @@
         "ratio": 0.68
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.074,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.23
+      },
+      "quality_score": 2
     }
   },
   "sh560570": {
@@ -6742,6 +7459,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.51
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.069,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
       },
       "quality_score": 2
     }
@@ -6849,6 +7577,17 @@
         "ratio": 0.54
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.914,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.49
+      },
+      "quality_score": -1
     }
   },
   "sh588020": {
@@ -6953,6 +7692,17 @@
         "ratio": 1.12
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.558,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 1
     }
   },
   "sh517350": {
@@ -7065,6 +7815,17 @@
         "ratio": 1.21
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.691,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 1
     }
   },
   "sh517850": {
@@ -7166,6 +7927,17 @@
         "ratio": 0.61
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.05,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.22
+      },
+      "quality_score": 1
     }
   },
   "sh513310": {
@@ -7275,6 +8047,17 @@
           "量比1.6x"
         ],
         "ratio": 1.63
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 3.649,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.44
       },
       "quality_score": 1
     }
@@ -7391,6 +8174,17 @@
         "ratio": 1.1
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.725,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.12
+      },
+      "quality_score": 1
     }
   },
   "sh517900": {
@@ -7492,6 +8286,17 @@
         "ratio": 1.02
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.632,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.57
+      },
+      "quality_score": 0
     }
   },
   "sh517300": {
@@ -7591,6 +8396,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.36
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.835,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.88
       },
       "quality_score": -1
     }
@@ -7698,6 +8514,17 @@
         "ratio": 1.4
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.83,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
+      },
+      "quality_score": 2
     }
   },
   "sz159777": {
@@ -7805,6 +8632,17 @@
         "ratio": 1.0
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.888,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 3
     }
   },
   "sh561580": {
@@ -7908,6 +8746,17 @@
         "ratio": 1.2
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.294,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.09
+      },
+      "quality_score": 0
     }
   },
   "sh515910": {
@@ -8012,6 +8861,17 @@
         "ratio": 1.12
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.572,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": -1
     }
   },
   "sh512010": {
@@ -8111,6 +8971,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.78
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.388,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.65
       },
       "quality_score": 2
     }
@@ -8221,6 +9092,17 @@
         "ratio": 0.77
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.151,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.07
+      },
+      "quality_score": 1
     }
   },
   "sh512970": {
@@ -8366,6 +9248,17 @@
         "ratio": 0.67
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.619,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.06
+      },
+      "quality_score": 2
     }
   },
   "sh512950": {
@@ -8465,6 +9358,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.95
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.418,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
       },
       "quality_score": 1
     }
@@ -8582,6 +9486,17 @@
         "ratio": 0.51
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.108,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
+      },
+      "quality_score": 3
     }
   },
   "sh515950": {
@@ -8683,6 +9598,17 @@
         "ratio": 0.85
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.977,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 4
     }
   },
   "sh560030": {
@@ -8784,6 +9710,17 @@
         "ratio": 0.01
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.319,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 4
     }
   },
   "sh510090": {
@@ -8894,6 +9831,17 @@
         "ratio": 0.07
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 2.463,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.15
+      },
+      "quality_score": 1
     }
   },
   "sh516560": {
@@ -8997,6 +9945,20 @@
           "量比1.8x"
         ],
         "ratio": 1.79
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.796,
+      "total_score": 8,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.5x",
+          "连续放量"
+        ],
+        "ratio": 1.52
       },
       "quality_score": 3
     }
@@ -9117,6 +10079,17 @@
         "ratio": 1.65
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.233,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 0
     }
   },
   "sz159912": {
@@ -9224,6 +10197,17 @@
         "ratio": 0.54
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.469,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.56
+      },
+      "quality_score": 1
     }
   },
   "sh511770": {
@@ -9325,6 +10309,20 @@
         "ratio": 0.02
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 100.005,
+      "total_score": 8,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比2.5x",
+          "显著放量"
+        ],
+        "ratio": 2.52
+      },
+      "quality_score": 1
     }
   },
   "sh588330": {
@@ -9432,6 +10430,17 @@
         "ratio": 0.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.756,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.78
+      },
+      "quality_score": 1
     }
   },
   "sz159301": {
@@ -9533,6 +10542,17 @@
         "ratio": 0.83
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.966,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 3
     }
   },
   "sh512960": {
@@ -9627,6 +10647,17 @@
         "ratio": 0.74
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.376,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 1
     }
   },
   "sh510990": {
@@ -9722,6 +10753,20 @@
         "ratio": 1.69
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.992,
+      "total_score": 7,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.6x",
+          "连续放量"
+        ],
+        "ratio": 1.61
+      },
+      "quality_score": 3
     }
   },
   "sh561130": {
@@ -9812,6 +10857,17 @@
         "ratio": 0.61
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.903,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.9
+      },
+      "quality_score": 3
     }
   },
   "sh512880": {
@@ -9908,6 +10964,17 @@
         "ratio": 0.84
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.966,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.68
+      },
+      "quality_score": 1
     }
   },
   "sh515650": {
@@ -9998,6 +11065,19 @@
         "score": 0,
         "detail": [],
         "ratio": 1.14
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.213,
+      "total_score": 10,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.7x"
+        ],
+        "ratio": 1.71
       },
       "quality_score": 3
     }
@@ -10106,6 +11186,17 @@
         "ratio": 0.72
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.188,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.54
+      },
+      "quality_score": 3
     }
   },
   "sh512100": {
@@ -10210,6 +11301,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.503,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.62
+      },
+      "quality_score": 3
     }
   },
   "sz159949": {
@@ -10316,6 +11418,17 @@
         "ratio": 0.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.026,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.79
+      },
+      "quality_score": 1
     }
   },
   "sz159781": {
@@ -10420,6 +11533,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.06
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.737,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
       },
       "quality_score": 1
     }
@@ -10529,6 +11653,17 @@
         "ratio": 0.9
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.191,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 3
     }
   },
   "sz159845": {
@@ -10633,6 +11768,17 @@
         "ratio": 0.76
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.568,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.87
+      },
+      "quality_score": 3
     }
   },
   "sh512370": {
@@ -10740,6 +11886,17 @@
         "ratio": 0.43
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.014,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 1
     }
   },
   "sz159226": {
@@ -10843,6 +12000,17 @@
         "ratio": 0.81
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.102,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 1
     }
   },
   "sh563280": {
@@ -10968,6 +12136,17 @@
         "ratio": 1.31
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.625,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.67
+      },
+      "quality_score": 3
     }
   },
   "sz159991": {
@@ -11074,6 +12253,17 @@
         "ratio": 0.72
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.531,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.06
+      },
+      "quality_score": 3
     }
   },
   "sz159015": {
@@ -11183,6 +12373,17 @@
         "ratio": 1.41
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.667,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.39
+      },
+      "quality_score": 1
     }
   },
   "sh560660": {
@@ -11300,6 +12501,17 @@
         "ratio": 0.89
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.878,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": -1
     }
   },
   "sh561060": {
@@ -11414,6 +12626,21 @@
         "ratio": 1.62
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.163,
+      "total_score": 9,
+      "volume": {
+        "score": 3,
+        "detail": [
+          "量比2.3x",
+          "显著放量",
+          "连续放量"
+        ],
+        "ratio": 2.32
+      },
+      "quality_score": 3
     }
   },
   "sh513070": {
@@ -11520,6 +12747,20 @@
         "ratio": 2.13
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.122,
+      "total_score": 10,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.5x",
+          "连续放量"
+        ],
+        "ratio": 1.52
+      },
+      "quality_score": 4
     }
   },
   "sz159678": {
@@ -11621,6 +12862,17 @@
         "ratio": 0.86
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.295,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.52
+      },
+      "quality_score": 3
     }
   },
   "sh517990": {
@@ -11723,6 +12975,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.17
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.917,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.38
       },
       "quality_score": 2
     }
@@ -11829,6 +13092,17 @@
         "ratio": 0.64
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.086,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 2
     }
   },
   "sh588760": {
@@ -11932,6 +13206,19 @@
         "ratio": 0.97
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.63,
+      "total_score": 5,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.63
+      },
+      "quality_score": 3
     }
   },
   "sh512800": {
@@ -12033,6 +13320,17 @@
         "ratio": 0.79
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.902,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
+      },
+      "quality_score": 0
     }
   },
   "sh515920": {
@@ -12136,6 +13434,17 @@
         "ratio": 0.35
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.975,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.2
+      },
+      "quality_score": 3
     }
   },
   "sz159653": {
@@ -12241,6 +13550,17 @@
         "ratio": 0.35
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.039,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.03
+      },
+      "quality_score": 1
     }
   },
   "sh512930": {
@@ -12347,6 +13667,17 @@
         "ratio": 0.87
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.481,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 1
     }
   },
   "sz159529": {
@@ -12448,6 +13779,17 @@
         "ratio": 0.45
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.303,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.46
+      },
+      "quality_score": 1
     }
   },
   "sh563900": {
@@ -12549,6 +13891,17 @@
         "ratio": 1.07
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.143,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.88
+      },
+      "quality_score": -1
     }
   },
   "sz159773": {
@@ -12656,6 +14009,17 @@
         "ratio": 0.61
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.948,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
+      },
+      "quality_score": 3
     }
   },
   "sh517180": {
@@ -12761,6 +14125,17 @@
         "ratio": 0.98
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.557,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.37
+      },
+      "quality_score": 0
     }
   },
   "sz159903": {
@@ -12867,6 +14242,17 @@
         "ratio": 0.96
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.314,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
+      },
+      "quality_score": 3
     }
   },
   "sh510010": {
@@ -12985,6 +14371,17 @@
         "ratio": 0.04
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.765,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.15
+      },
+      "quality_score": 4
     }
   },
   "sh517550": {
@@ -13090,6 +14487,17 @@
           "量比1.5x"
         ],
         "ratio": 1.52
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.675,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
       },
       "quality_score": 4
     }
@@ -13200,6 +14608,17 @@
         "ratio": 0.71
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.745,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.06
+      },
+      "quality_score": 3
     }
   },
   "sh588850": {
@@ -13307,6 +14726,17 @@
         "ratio": 1.01
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.341,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 3
     }
   },
   "sh588200": {
@@ -13413,6 +14843,17 @@
         "ratio": 1.24
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.913,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 1
     }
   },
   "sh560800": {
@@ -13522,6 +14963,17 @@
         "ratio": 1.42
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.939,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.03
+      },
+      "quality_score": -1
     }
   },
   "sz159391": {
@@ -13626,6 +15078,17 @@
         "ratio": 0.82
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.18,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.08
+      },
+      "quality_score": 0
     }
   },
   "sz159761": {
@@ -13733,6 +15196,17 @@
         "ratio": 1.27
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.612,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 3
     }
   },
   "sh515750": {
@@ -13836,6 +15310,17 @@
         "ratio": 1.06
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.789,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.09
+      },
+      "quality_score": 1
     }
   },
   "sh511950": {
@@ -13933,6 +15418,17 @@
         "ratio": 0.79
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 100.002,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.21
+      },
+      "quality_score": 1
     }
   },
   "sh511990": {
@@ -14040,6 +15536,17 @@
         "ratio": 0.86
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.005,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.27
+      },
+      "quality_score": 2
     }
   },
   "sh511970": {
@@ -14128,6 +15635,21 @@
         "score": 0,
         "detail": [],
         "ratio": 0.46
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 100.001,
+      "total_score": 7,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比5.9x",
+          "显著放量",
+          "⚠️爆量冲高"
+        ],
+        "ratio": 5.88
       },
       "quality_score": 1
     }
@@ -14231,6 +15753,20 @@
         "ratio": 1.28
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.815,
+      "total_score": 9,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比2.2x",
+          "显著放量"
+        ],
+        "ratio": 2.22
+      },
+      "quality_score": 3
     }
   },
   "sh513090": {
@@ -14336,6 +15872,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.99
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.487,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
       },
       "quality_score": 1
     }
@@ -14445,6 +15992,17 @@
         "ratio": 1.06
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.015,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 1
     }
   },
   "sz159335": {
@@ -14542,6 +16100,17 @@
         "ratio": 0.53
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.349,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.27
+      },
+      "quality_score": 1
     }
   },
   "sh588710": {
@@ -14641,6 +16210,17 @@
         "ratio": 2.14
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.834,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.1
+      },
+      "quality_score": 2
     }
   },
   "sz159736": {
@@ -14743,6 +16323,20 @@
         "ratio": 2.38
       },
       "quality_score": 5
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.649,
+      "total_score": 7,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.9x",
+          "连续放量"
+        ],
+        "ratio": 1.88
+      },
+      "quality_score": 4
     }
   },
   "sh515090": {
@@ -14838,6 +16432,17 @@
         "ratio": 2.11
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.22,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.44
+      },
+      "quality_score": 3
     }
   },
   "sh588170": {
@@ -14935,6 +16540,17 @@
         "ratio": 1.89
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.809,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.11
+      },
+      "quality_score": 2
     }
   },
   "sz159295": {
@@ -15025,6 +16641,17 @@
         "ratio": 0.76
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.667,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 3
     }
   },
   "sh563360": {
@@ -15126,6 +16753,17 @@
         "ratio": 0.93
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.089,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
+      },
+      "quality_score": 1
     }
   },
   "sh510210": {
@@ -15227,6 +16865,17 @@
         "ratio": 0.55
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.944,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.47
+      },
+      "quality_score": 1
     }
   },
   "sz159593": {
@@ -15328,6 +16977,17 @@
         "ratio": 0.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.212,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 1
     }
   },
   "sh515160": {
@@ -15435,6 +17095,17 @@
         "ratio": 1.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.395,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 3
     }
   },
   "sz159836": {
@@ -15539,6 +17210,17 @@
         "ratio": 0.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.895,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 1
     }
   },
   "sz159350": {
@@ -15640,6 +17322,17 @@
         "ratio": 0.89
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.21,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 1
     }
   },
   "sh561300": {
@@ -15741,6 +17434,17 @@
         "ratio": 1.32
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.96,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.23
+      },
+      "quality_score": 3
     }
   },
   "sz159966": {
@@ -15845,6 +17549,17 @@
         "ratio": 0.92
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.416,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.79
+      },
+      "quality_score": 3
     }
   },
   "sh562310": {
@@ -15948,6 +17663,19 @@
         "ratio": 0.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.823,
+      "total_score": 2,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.57
+      },
+      "quality_score": 1
     }
   },
   "sh515590": {
@@ -16055,6 +17783,17 @@
         "ratio": 0.99
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.688,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
+      },
+      "quality_score": 3
     }
   },
   "sh562070": {
@@ -16160,6 +17899,17 @@
         "ratio": 1.28
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.921,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.98
+      },
+      "quality_score": 1
     }
   },
   "sh512030": {
@@ -16261,6 +18011,17 @@
         "ratio": 1.48
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.957,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 3
     }
   },
   "sh512260": {
@@ -16369,6 +18130,17 @@
         "ratio": 0.51
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.767,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.73
+      },
+      "quality_score": 1
     }
   },
   "sh517520": {
@@ -16470,6 +18242,17 @@
         "ratio": 0.85
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.611,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.65
+      },
+      "quality_score": 3
     }
   },
   "sz159262": {
@@ -16576,6 +18359,17 @@
         "ratio": 0.85
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.627,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 3
     }
   },
   "sz159687": {
@@ -16679,6 +18473,17 @@
         "ratio": 0.74
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.528,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.84
+      },
+      "quality_score": -1
     }
   },
   "sh513920": {
@@ -16778,6 +18583,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.65
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.531,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
       },
       "quality_score": 3
     }
@@ -16881,6 +18697,17 @@
         "ratio": 0.85
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.048,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
+      },
+      "quality_score": -1
     }
   },
   "sz159822": {
@@ -16987,6 +18814,17 @@
         "ratio": 1.19
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.522,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
+      },
+      "quality_score": 3
     }
   },
   "sh520750": {
@@ -17097,6 +18935,17 @@
         "ratio": 1.19
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.632,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 1
     }
   },
   "sh513600": {
@@ -17200,6 +19049,17 @@
         "ratio": 0.78
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.409,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.73
+      },
+      "quality_score": 3
     }
   },
   "sz159570": {
@@ -17301,6 +19161,17 @@
         "ratio": 0.74
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.377,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.67
+      },
+      "quality_score": 2
     }
   },
   "sz159141": {
@@ -17402,6 +19273,17 @@
         "ratio": 0.84
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.88,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.59
+      },
+      "quality_score": 1
     }
   },
   "sh561310": {
@@ -17503,6 +19385,17 @@
         "ratio": 0.39
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.508,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.49
+      },
+      "quality_score": 1
     }
   },
   "sh588160": {
@@ -17611,6 +19504,17 @@
         "ratio": 1.55
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.824,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 1
     }
   },
   "sh513630": {
@@ -17710,6 +19614,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.98
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.568,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.95
       },
       "quality_score": 4
     }
@@ -17813,6 +19728,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.962,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
+      },
+      "quality_score": 1
     }
   },
   "sz159363": {
@@ -17916,6 +19842,17 @@
         "ratio": 1.1
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.82,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.98
+      },
+      "quality_score": 1
     }
   },
   "sh589070": {
@@ -18017,6 +19954,17 @@
         "ratio": 1.28
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.783,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.94
+      },
+      "quality_score": 3
     }
   },
   "sz159698": {
@@ -18116,6 +20064,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.89
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.818,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.14
       },
       "quality_score": 3
     }
@@ -18222,6 +20181,17 @@
         "ratio": 0.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.007,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.63
+      },
+      "quality_score": 1
     }
   },
   "sh512220": {
@@ -18325,6 +20295,17 @@
         "ratio": 1.25
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.885,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 1
     }
   },
   "sh563560": {
@@ -18426,6 +20407,17 @@
         "ratio": 0.95
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.825,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.1
+      },
+      "quality_score": -1
     }
   },
   "sz159506": {
@@ -18525,6 +20517,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.91
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.198,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
       },
       "quality_score": 4
     }
@@ -18631,6 +20634,17 @@
         "ratio": 0.93
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.594,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.9
+      },
+      "quality_score": 3
     }
   },
   "sh516800": {
@@ -18734,6 +20748,17 @@
         "ratio": 0.86
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.748,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
+      },
+      "quality_score": -1
     }
   },
   "sz159997": {
@@ -18833,6 +20858,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.23
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.55,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.89
       },
       "quality_score": -1
     }
@@ -18938,6 +20974,17 @@
         "ratio": 0.55
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.793,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 3
     }
   },
   "sh561420": {
@@ -19039,6 +21086,20 @@
         "ratio": 1.4
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.085,
+      "total_score": 7,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.6x",
+          "连续放量"
+        ],
+        "ratio": 1.59
+      },
+      "quality_score": 1
     }
   },
   "sz159719": {
@@ -19141,6 +21202,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.47
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.65,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.96
       },
       "quality_score": 2
     }
@@ -19248,6 +21320,17 @@
         "ratio": 1.19
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.357,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 3
     }
   },
   "sh520500": {
@@ -19347,6 +21430,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.86
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.291,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.67
       },
       "quality_score": 2
     }
@@ -19456,6 +21550,17 @@
         "ratio": 1.25
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.647,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.28
+      },
+      "quality_score": 3
     }
   },
   "sh588790": {
@@ -19560,6 +21665,17 @@
         "ratio": 0.83
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.671,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 1
     }
   },
   "sz159909": {
@@ -19659,6 +21775,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.95
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.913,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.99
       },
       "quality_score": -1
     }
@@ -19764,6 +21891,17 @@
         "ratio": 0.97
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.93,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 1
     }
   },
   "sz159329": {
@@ -19869,6 +22007,17 @@
         "ratio": 1.05
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.833,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 3
     }
   },
   "sz159611": {
@@ -19970,6 +22119,17 @@
         "ratio": 1.11
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.023,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 1
     }
   },
   "sz159939": {
@@ -20074,6 +22234,21 @@
         "ratio": 1.29
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.836,
+      "total_score": 4,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比3.7x",
+          "显著放量",
+          "⚠️爆量冲高"
+        ],
+        "ratio": 3.74
+      },
+      "quality_score": 1
     }
   },
   "sh516970": {
@@ -20178,6 +22353,17 @@
         "ratio": 0.73
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.98,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.68
+      },
+      "quality_score": 3
     }
   },
   "sz159355": {
@@ -20284,6 +22470,17 @@
         "ratio": 1.88
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.102,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.99
+      },
+      "quality_score": 2
     }
   },
   "sz159760": {
@@ -20383,6 +22580,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.94
+      },
+      "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.578,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.42
       },
       "quality_score": 2
     }
@@ -20488,6 +22696,17 @@
         "ratio": 1.24
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.466,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": -1
     }
   },
   "sh510290": {
@@ -20589,6 +22808,17 @@
         "ratio": 0.26
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.295,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.41
+      },
+      "quality_score": 3
     }
   },
   "sz159786": {
@@ -20690,6 +22920,17 @@
         "ratio": 1.11
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.867,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.95
+      },
+      "quality_score": 3
     }
   },
   "sh517330": {
@@ -20818,6 +23059,22 @@
         "ratio": 3.33
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.838,
+      "total_score": 4,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比3.7x",
+          "显著放量",
+          "⚠️爆量冲高",
+          "连续放量"
+        ],
+        "ratio": 3.67
+      },
+      "quality_score": 1
     }
   },
   "sz159003": {
@@ -20920,6 +23177,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.64
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 100.0,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.39
       },
       "quality_score": -1
     }
@@ -21028,6 +23296,17 @@
         "ratio": 1.15
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.35,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": 3
     }
   },
   "sz159717": {
@@ -21133,6 +23412,17 @@
         "ratio": 0.32
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.908,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.63
+      },
+      "quality_score": 3
     }
   },
   "sz159517": {
@@ -21238,6 +23528,17 @@
         "ratio": 1.36
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.125,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.27
+      },
+      "quality_score": 3
     }
   },
   "sz159913": {
@@ -21350,6 +23651,19 @@
         "ratio": 0.13
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.261,
+      "total_score": 5,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.61
+      },
+      "quality_score": 3
     }
   },
   "sh511910": {
@@ -21433,6 +23747,21 @@
         "ratio": 0.23
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 100.006,
+      "total_score": 9,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比4.8x",
+          "显著放量",
+          "⚠️爆量冲高"
+        ],
+        "ratio": 4.81
+      },
+      "quality_score": 0
     }
   },
   "sh560990": {
@@ -21543,6 +23872,17 @@
         "ratio": 1.1
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.889,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.48
+      },
+      "quality_score": 1
     }
   },
   "sh511690": {
@@ -21646,6 +23986,17 @@
         "ratio": 0.66
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.005,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.08
+      },
+      "quality_score": 2
     }
   },
   "sz159791": {
@@ -21736,6 +24087,17 @@
         "ratio": 0.92
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.982,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 3
     }
   },
   "sz159995": {
@@ -21839,6 +24201,17 @@
         "ratio": 1.34
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.877,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 3
     }
   },
   "sh510160": {
@@ -21939,6 +24312,17 @@
         "ratio": 1.29
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.897,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.45
+      },
+      "quality_score": 0
     }
   },
   "sz159707": {
@@ -22037,6 +24421,17 @@
         "ratio": 1.22
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.461,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.96
+      },
+      "quality_score": 1
     }
   },
   "sh510130": {
@@ -22132,6 +24527,17 @@
           "⚠️爆量冲高"
         ],
         "ratio": 4.3
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 6.836,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
       },
       "quality_score": 3
     }
@@ -22237,6 +24643,17 @@
         "ratio": 1.37
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.807,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.94
+      },
+      "quality_score": 1
     }
   },
   "sh512760": {
@@ -22340,6 +24757,17 @@
         "ratio": 1.33
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.867,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 3
     }
   },
   "sh515320": {
@@ -22430,6 +24858,17 @@
         "ratio": 1.13
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.11,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 1
     }
   },
   "sz159808": {
@@ -22522,6 +24961,17 @@
         "ratio": 0.75
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.908,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 1
     }
   },
   "sh560080": {
@@ -22612,6 +25062,19 @@
         "ratio": 1.24
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.974,
+      "total_score": 9,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.57
+      },
+      "quality_score": 2
     }
   },
   "sh515760": {
@@ -22704,6 +25167,17 @@
         "ratio": 0.42
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.284,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.62
+      },
+      "quality_score": 3
     }
   },
   "sz159665": {
@@ -22794,6 +25268,17 @@
         "ratio": 1.22
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.867,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 3
     }
   },
   "sh512650": {
@@ -22884,6 +25369,17 @@
         "ratio": 0.72
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.175,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.1
+      },
+      "quality_score": 3
     }
   },
   "sh516380": {
@@ -22989,6 +25485,17 @@
         "ratio": 2.69
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.662,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.29
+      },
+      "quality_score": 3
     }
   },
   "sh516130": {
@@ -23079,6 +25586,19 @@
         "ratio": 0.88
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.756,
+      "total_score": 7,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.8x"
+        ],
+        "ratio": 1.8
+      },
+      "quality_score": 3
     }
   },
   "sz159516": {
@@ -23171,6 +25691,17 @@
         "ratio": 1.69
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.575,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 2
     }
   },
   "sh563330": {
@@ -23272,6 +25803,17 @@
         "ratio": 1.09
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 3.587,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.86
+      },
+      "quality_score": 1
     }
   },
   "sh588230": {
@@ -23375,6 +25917,17 @@
         "ratio": 1.07
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.369,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 1
     }
   },
   "sh561550": {
@@ -23481,6 +26034,17 @@
         "ratio": 0.6
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.13,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 3
     }
   },
   "sz159290": {
@@ -23591,6 +26155,17 @@
         "ratio": 1.63
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.853,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.54
+      },
+      "quality_score": 3
     }
   },
   "sz159617": {
@@ -23698,6 +26273,20 @@
         "ratio": 2.23
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.371,
+      "total_score": 7,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.7x",
+          "连续放量"
+        ],
+        "ratio": 1.68
+      },
+      "quality_score": 4
     }
   },
   "sh563090": {
@@ -23799,6 +26388,17 @@
         "ratio": 0.37
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.244,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.59
+      },
+      "quality_score": -1
     }
   },
   "sh562060": {
@@ -23898,6 +26498,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.76
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.632,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
       },
       "quality_score": 3
     }
@@ -24001,6 +26612,17 @@
         "ratio": 0.71
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 2.492,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.88
+      },
+      "quality_score": 1
     }
   },
   "sz159659": {
@@ -24102,6 +26724,17 @@
         "ratio": 0.62
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 2.201,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 3
     }
   },
   "sz159941": {
@@ -24203,6 +26836,17 @@
         "ratio": 0.88
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.511,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.08
+      },
+      "quality_score": 1
     }
   },
   "sh513390": {
@@ -24302,6 +26946,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.55
+      },
+      "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 2.244,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.03
       },
       "quality_score": -1
     }
@@ -24409,6 +27064,17 @@
         "ratio": 0.77
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.464,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 3
     }
   },
   "sh513330": {
@@ -24512,6 +27178,17 @@
         "ratio": 0.87
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.288,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.96
+      },
+      "quality_score": 3
     }
   },
   "sh513850": {
@@ -24613,6 +27290,17 @@
         "ratio": 1.05
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.696,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.91
+      },
+      "quality_score": 1
     }
   },
   "sz159509": {
@@ -24714,6 +27402,17 @@
         "ratio": 0.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 2.589,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 3
     }
   },
   "sh515220": {
@@ -24815,6 +27514,17 @@
         "ratio": 0.67
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.179,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.34
+      },
+      "quality_score": 1
     }
   },
   "sh513560": {
@@ -24922,6 +27632,17 @@
         "ratio": 0.95
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.867,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 1
     }
   },
   "sz159605": {
@@ -25028,6 +27749,17 @@
         "ratio": 0.77
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.681,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 3
     }
   },
   "sh510900": {
@@ -25127,6 +27859,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.96
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.928,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.33
       },
       "quality_score": 3
     }
@@ -25236,6 +27979,19 @@
         "ratio": 1.83
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.856,
+      "total_score": 2,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.37
+      },
+      "quality_score": 3
     }
   },
   "sz159518": {
@@ -25337,6 +28093,17 @@
         "ratio": 0.47
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.12,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.45
+      },
+      "quality_score": -1
     }
   },
   "sh513050": {
@@ -25442,6 +28209,17 @@
         "ratio": 0.86
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.874,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.78
+      },
+      "quality_score": 3
     }
   },
   "sh513520": {
@@ -25543,6 +28321,17 @@
         "ratio": 1.09
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.942,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 3
     }
   },
   "sz159309": {
@@ -25644,6 +28433,17 @@
         "ratio": 0.68
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.257,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": 1
     }
   },
   "sz159366": {
@@ -25745,6 +28545,17 @@
         "ratio": 0.7
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.306,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
+      },
+      "quality_score": -1
     }
   },
   "sz159259": {
@@ -25852,6 +28663,17 @@
         "ratio": 0.92
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.863,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.9
+      },
+      "quality_score": 1
     }
   },
   "sh520940": {
@@ -25959,6 +28781,17 @@
         "ratio": 0.77
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.888,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.15
+      },
+      "quality_score": 3
     }
   },
   "sh520770": {
@@ -26066,6 +28899,17 @@
         "ratio": 1.39
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.823,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.25
+      },
+      "quality_score": 3
     }
   },
   "sz159920": {
@@ -26169,6 +29013,17 @@
         "ratio": 0.66
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.305,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 3
     }
   },
   "sh512400": {
@@ -26270,6 +29125,17 @@
         "ratio": 0.87
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.316,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.62
+      },
+      "quality_score": 1
     }
   },
   "sh517660": {
@@ -26375,6 +29241,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.981,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 3
     }
   },
   "sh515880": {
@@ -26474,6 +29351,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.8
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.402,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
       },
       "quality_score": 1
     }
@@ -26579,6 +29467,22 @@
         "ratio": 1.56
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.199,
+      "total_score": 5,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比3.5x",
+          "显著放量",
+          "⚠️爆量冲高",
+          "连续放量"
+        ],
+        "ratio": 3.51
+      },
+      "quality_score": -1
     }
   },
   "sh561360": {
@@ -26680,6 +29584,17 @@
         "ratio": 0.69
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.297,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.47
+      },
+      "quality_score": -1
     }
   },
   "sh513500": {
@@ -26781,6 +29696,17 @@
         "ratio": 0.4
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 2.528,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 3
     }
   },
   "sh513880": {
@@ -26882,6 +29808,17 @@
         "ratio": 0.84
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.813,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 3
     }
   },
   "sh513170": {
@@ -26983,6 +29920,17 @@
         "ratio": 0.45
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.471,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.36
+      },
+      "quality_score": 3
     }
   },
   "sh513060": {
@@ -27084,6 +30032,17 @@
         "ratio": 0.79
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.533,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
+      },
+      "quality_score": 1
     }
   },
   "sz159102": {
@@ -27185,6 +30144,17 @@
         "ratio": 0.6
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.773,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.55
+      },
+      "quality_score": 1
     }
   },
   "sz159811": {
@@ -27286,6 +30256,17 @@
         "ratio": 0.94
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.902,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.57
+      },
+      "quality_score": 3
     }
   },
   "sz159718": {
@@ -27387,6 +30368,17 @@
         "ratio": 0.85
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.852,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.63
+      },
+      "quality_score": -1
     }
   },
   "sh513190": {
@@ -27486,6 +30478,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.77
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.772,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.79
       },
       "quality_score": 3
     }
@@ -27589,6 +30592,17 @@
         "ratio": 0.59
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.014,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 1
     }
   },
   "sz159545": {
@@ -27692,6 +30706,17 @@
         "ratio": 1.03
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.239,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 1
     }
   },
   "sh513080": {
@@ -27793,6 +30818,17 @@
         "ratio": 0.62
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.581,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.03
+      },
+      "quality_score": 1
     }
   },
   "sh512330": {
@@ -27901,6 +30937,17 @@
         "ratio": 1.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.487,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 1
     }
   },
   "sh510880": {
@@ -28002,6 +31049,17 @@
         "ratio": 0.98
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 3.412,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": 0
     }
   },
   "sh513030": {
@@ -28101,6 +31159,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.58
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.666,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.98
       },
       "quality_score": 1
     }
@@ -28206,6 +31275,17 @@
         "ratio": 0.99
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.499,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.04
+      },
+      "quality_score": 3
     }
   },
   "sh513750": {
@@ -28309,6 +31389,17 @@
         "ratio": 1.72
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.332,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 1
     }
   },
   "sh512200": {
@@ -28414,6 +31505,17 @@
         "ratio": 1.94
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.084,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 3
     }
   },
   "sz159107": {
@@ -28519,6 +31621,17 @@
         "ratio": 0.93
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.657,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": -1
     }
   },
   "sh515080": {
@@ -28620,6 +31733,17 @@
         "ratio": 0.73
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.56,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.73
+      },
+      "quality_score": 2
     }
   },
   "sh513950": {
@@ -28730,6 +31854,17 @@
         "ratio": 0.72
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.181,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.52
+      },
+      "quality_score": 3
     }
   },
   "sh513800": {
@@ -28831,6 +31966,17 @@
         "ratio": 0.66
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.702,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.64
+      },
+      "quality_score": 1
     }
   },
   "sz159735": {
@@ -28937,6 +32083,19 @@
         "ratio": 2.16
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.681,
+      "total_score": 9,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.36
+      },
+      "quality_score": 2
     }
   },
   "sh512890": {
@@ -29040,6 +32199,17 @@
         "ratio": 0.77
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.245,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 0
     }
   },
   "sz159852": {
@@ -29150,6 +32320,17 @@
         "ratio": 1.04
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.619,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.0
+      },
+      "quality_score": -1
     }
   },
   "sz159906": {
@@ -29251,6 +32432,17 @@
         "ratio": 0.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.088,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.61
+      },
+      "quality_score": 3
     }
   },
   "sz159998": {
@@ -29357,6 +32549,17 @@
         "ratio": 1.65
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.817,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.23
+      },
+      "quality_score": 1
     }
   },
   "sz159870": {
@@ -29458,6 +32661,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.63
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.652,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
       },
       "quality_score": 1
     }
@@ -29563,6 +32777,17 @@
         "ratio": 0.47
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 2.022,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.57
+      },
+      "quality_score": 3
     }
   },
   "sz159725": {
@@ -29664,6 +32889,17 @@
         "ratio": 0.73
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.691,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 3
     }
   },
   "sz159188": {
@@ -29778,6 +33014,20 @@
         "ratio": 1.76
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.984,
+      "total_score": 10,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.5x",
+          "连续放量"
+        ],
+        "ratio": 1.52
+      },
+      "quality_score": 3
     }
   },
   "sz159307": {
@@ -29879,6 +33129,17 @@
         "ratio": 0.77
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.082,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.82
+      },
+      "quality_score": 3
     }
   },
   "sh512170": {
@@ -29978,6 +33239,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.1
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.339,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
       },
       "quality_score": 4
     }
@@ -30081,6 +33353,17 @@
         "ratio": 0.8
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.5,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 1
     }
   },
   "sh561080": {
@@ -30195,6 +33478,17 @@
         "ratio": 1.57
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.074,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.28
+      },
+      "quality_score": 3
     }
   },
   "sz159625": {
@@ -30294,6 +33588,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.01
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.184,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
       },
       "quality_score": 1
     }
@@ -30398,6 +33703,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.73
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.338,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
       },
       "quality_score": 1
     }
@@ -30505,6 +33821,17 @@
         "ratio": 0.74
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.639,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.88
+      },
+      "quality_score": 3
     }
   },
   "sz159235": {
@@ -30604,6 +33931,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.81
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.108,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
       },
       "quality_score": 3
     }
@@ -30709,6 +34047,17 @@
         "ratio": 0.8
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.011,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.21
+      },
+      "quality_score": 4
     }
   },
   "sz159005": {
@@ -30818,6 +34167,17 @@
         "ratio": 1.49
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.001,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.67
+      },
+      "quality_score": 4
     }
   },
   "sh511850": {
@@ -30921,6 +34281,20 @@
         "ratio": 0.73
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.011,
+      "total_score": 10,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比2.5x",
+          "显著放量"
+        ],
+        "ratio": 2.47
+      },
+      "quality_score": 4
     }
   },
   "sh511670": {
@@ -31011,6 +34385,17 @@
         "ratio": 0.65
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 100.006,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.06
+      },
+      "quality_score": 3
     }
   },
   "sh511800": {
@@ -31114,6 +34499,17 @@
         "ratio": 0.71
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 100.004,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.84
+      },
+      "quality_score": 0
     }
   },
   "sh560650": {
@@ -31224,6 +34620,17 @@
         "ratio": 0.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.823,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.61
+      },
+      "quality_score": 1
     }
   },
   "sh560160": {
@@ -31325,6 +34732,20 @@
         "ratio": 1.79
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.97,
+      "total_score": 8,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.6x",
+          "连续放量"
+        ],
+        "ratio": 1.59
+      },
+      "quality_score": 3
     }
   },
   "sh516160": {
@@ -31415,6 +34836,17 @@
         "ratio": 0.54
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.822,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 1
     }
   },
   "sh516460": {
@@ -31509,6 +34941,17 @@
         "ratio": 0.75
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.185,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
+      },
+      "quality_score": 3
     }
   },
   "sh512980": {
@@ -31599,6 +35042,17 @@
         "ratio": 0.49
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.759,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.48
+      },
+      "quality_score": 3
     }
   },
   "sh563060": {
@@ -31687,6 +35141,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.2
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.055,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.14
       },
       "quality_score": 1
     }
@@ -31787,6 +35252,19 @@
         "ratio": 1.87
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.747,
+      "total_score": 6,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.4
+      },
+      "quality_score": 4
     }
   },
   "sz159936": {
@@ -31887,6 +35365,17 @@
         "ratio": 1.31
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.843,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.29
+      },
+      "quality_score": 4
     }
   },
   "sz159873": {
@@ -31981,6 +35470,19 @@
         "ratio": 1.26
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.526,
+      "total_score": 8,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.5x"
+        ],
+        "ratio": 1.52
+      },
+      "quality_score": 4
     }
   },
   "sh515030": {
@@ -32073,6 +35575,17 @@
         "ratio": 0.88
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.211,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.11
+      },
+      "quality_score": 3
     }
   },
   "sz159916": {
@@ -32171,6 +35684,17 @@
         "ratio": 1.86
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 4.744,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.28
+      },
+      "quality_score": 3
     }
   },
   "sh516110": {
@@ -32261,6 +35785,17 @@
         "ratio": 0.51
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.021,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.84
+      },
+      "quality_score": 3
     }
   },
   "sh560210": {
@@ -32353,6 +35888,17 @@
         "ratio": 1.51
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.841,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.86
+      },
+      "quality_score": 3
     }
   },
   "sh512690": {
@@ -32452,6 +35998,19 @@
         "ratio": 2.04
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.482,
+      "total_score": 8,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.37
+      },
+      "quality_score": 4
     }
   },
   "sz159766": {
@@ -32554,6 +36113,21 @@
         "ratio": 3.08
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.565,
+      "total_score": 10,
+      "volume": {
+        "score": 3,
+        "detail": [
+          "量比2.2x",
+          "显著放量",
+          "连续放量"
+        ],
+        "ratio": 2.22
+      },
+      "quality_score": 3
     }
   },
   "sz159572": {
@@ -32655,6 +36229,17 @@
         "ratio": 0.67
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.184,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 3
     }
   },
   "sz159606": {
@@ -32763,6 +36348,17 @@
         "ratio": 1.63
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.196,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.18
+      },
+      "quality_score": 1
     }
   },
   "sh560120": {
@@ -32868,6 +36464,17 @@
         "ratio": 0.95
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.201,
+      "total_score": 8,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.26
+      },
+      "quality_score": 4
     }
   },
   "sh520600": {
@@ -32971,6 +36578,19 @@
         "ratio": 0.83
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.746,
+      "total_score": 3,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.7x"
+        ],
+        "ratio": 1.75
+      },
+      "quality_score": 3
     }
   },
   "sh513180": {
@@ -33072,6 +36692,17 @@
         "ratio": 0.96
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.442,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.92
+      },
+      "quality_score": 3
     }
   },
   "sz159652": {
@@ -33173,6 +36804,17 @@
         "ratio": 0.84
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.202,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": 3
     }
   },
   "sz159636": {
@@ -33272,6 +36914,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.99
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.414,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
       },
       "quality_score": 1
     }
@@ -33377,6 +37030,17 @@
         "ratio": 1.59
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.986,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.13
+      },
+      "quality_score": 3
     }
   },
   "sz159930": {
@@ -33478,6 +37142,17 @@
         "ratio": 0.58
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.675,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.61
+      },
+      "quality_score": -1
     }
   },
   "sh520840": {
@@ -33579,6 +37254,17 @@
         "ratio": 1.05
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.565,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.9
+      },
+      "quality_score": 1
     }
   },
   "sz159750": {
@@ -33680,6 +37366,17 @@
         "ratio": 1.16
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.671,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.27
+      },
+      "quality_score": 3
     }
   },
   "sh520560": {
@@ -33779,6 +37476,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.08
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.715,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.43
       },
       "quality_score": 3
     }
@@ -33882,6 +37590,19 @@
         "ratio": 0.54
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.666,
+      "total_score": 3,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.5x"
+        ],
+        "ratio": 1.52
+      },
+      "quality_score": -1
     }
   },
   "sh520510": {
@@ -33983,6 +37704,17 @@
         "ratio": 0.99
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.863,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.04
+      },
+      "quality_score": 1
     }
   },
   "sh520990": {
@@ -34084,6 +37816,17 @@
         "ratio": 0.85
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.923,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.3
+      },
+      "quality_score": 1
     }
   },
   "sz159109": {
@@ -34192,6 +37935,17 @@
         "ratio": 2.02
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.703,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.94
+      },
+      "quality_score": 1
     }
   },
   "sh561330": {
@@ -34291,6 +38045,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.03
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.697,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
       },
       "quality_score": 1
     }
@@ -34394,6 +38159,17 @@
         "ratio": 0.73
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.234,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.1
+      },
+      "quality_score": 1
     }
   },
   "sh516510": {
@@ -34507,6 +38283,17 @@
         "ratio": 0.99
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.402,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": -1
     }
   },
   "sh513830": {
@@ -34613,6 +38400,17 @@
         "ratio": 2.8
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.12,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.32
+      },
+      "quality_score": 1
     }
   },
   "sh513990": {
@@ -34714,6 +38512,17 @@
         "ratio": 0.93
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.965,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.34
+      },
+      "quality_score": 1
     }
   },
   "sh510410": {
@@ -34815,6 +38624,17 @@
         "ratio": 0.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.634,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.65
+      },
+      "quality_score": 1
     }
   },
   "sz159892": {
@@ -34916,6 +38736,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.98
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.739,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
       },
       "quality_score": 1
     }
@@ -35023,6 +38854,17 @@
         "ratio": 0.75
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.0,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.93
+      },
+      "quality_score": -1
     }
   },
   "sh517080": {
@@ -35126,6 +38968,17 @@
         "ratio": 0.5
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.871,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.22
+      },
+      "quality_score": 1
     }
   },
   "sz159944": {
@@ -35227,6 +39080,17 @@
         "ratio": 0.53
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.155,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.79
+      },
+      "quality_score": 3
     }
   },
   "sh513360": {
@@ -35336,6 +39200,17 @@
         "ratio": 1.01
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.405,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.1
+      },
+      "quality_score": 3
     }
   },
   "sz159399": {
@@ -35437,6 +39312,17 @@
         "ratio": 0.69
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.928,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": 1
     }
   },
   "sz159108": {
@@ -35540,6 +39426,17 @@
         "ratio": 0.33
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.854,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.64
+      },
+      "quality_score": -1
     }
   },
   "sh517090": {
@@ -35641,6 +39538,17 @@
         "ratio": 0.58
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.651,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.41
+      },
+      "quality_score": 4
     }
   },
   "sh517880": {
@@ -35740,6 +39648,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.25
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.735,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.54
       },
       "quality_score": 4
     }
@@ -35843,6 +39762,17 @@
         "ratio": 1.09
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.825,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 3
     }
   },
   "sz159613": {
@@ -35979,6 +39909,17 @@
         "ratio": 1.8
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.829,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.08
+      },
+      "quality_score": 0
     }
   },
   "sh588830": {
@@ -36080,6 +40021,17 @@
         "ratio": 1.01
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.877,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
+      },
+      "quality_score": 3
     }
   },
   "sz159201": {
@@ -36179,6 +40131,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.66
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.122,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.67
       },
       "quality_score": 3
     }
@@ -36284,6 +40247,17 @@
         "ratio": 0.92
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.489,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.73
+      },
+      "quality_score": 3
     }
   },
   "sh512660": {
@@ -36388,6 +40362,17 @@
         "ratio": 0.61
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.954,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
+      },
+      "quality_score": 3
     }
   },
   "sh562850": {
@@ -36489,6 +40474,17 @@
         "ratio": 0.94
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.225,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.31
+      },
+      "quality_score": -1
     }
   },
   "sh560280": {
@@ -36590,6 +40586,17 @@
         "ratio": 0.68
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.338,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 1
     }
   },
   "sh515790": {
@@ -36691,6 +40698,17 @@
         "ratio": 0.71
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.644,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.86
+      },
+      "quality_score": 3
     }
   },
   "sz159387": {
@@ -36792,6 +40810,17 @@
         "ratio": 0.74
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.525,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 1
     }
   },
   "sh515150": {
@@ -36891,6 +40920,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.79
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.448,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
       },
       "quality_score": 3
     }
@@ -36994,6 +41034,17 @@
         "ratio": 0.66
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.137,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.96
+      },
+      "quality_score": 4
     }
   },
   "sh516910": {
@@ -37095,6 +41146,17 @@
         "ratio": 0.5
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.145,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.61
+      },
+      "quality_score": 3
     }
   },
   "sh560810": {
@@ -37204,6 +41266,17 @@
         "ratio": 0.13
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.229,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.06
+      },
+      "quality_score": 4
     }
   },
   "sh515900": {
@@ -37308,6 +41381,17 @@
         "ratio": 2.11
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.6,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 1
     }
   },
   "sh563930": {
@@ -37413,6 +41497,19 @@
         "ratio": 1.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.975,
+      "total_score": 3,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.42
+      },
+      "quality_score": 3
     }
   },
   "sh563210": {
@@ -37521,6 +41618,17 @@
         "ratio": 1.5
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.466,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
+      },
+      "quality_score": 1
     }
   },
   "sz159663": {
@@ -37624,6 +41732,17 @@
         "ratio": 0.81
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.738,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 3
     }
   },
   "sh516620": {
@@ -37725,6 +41844,17 @@
         "ratio": 0.46
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.872,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
+      },
+      "quality_score": 3
     }
   },
   "sz159790": {
@@ -37826,6 +41956,17 @@
         "ratio": 0.6
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.566,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 3
     }
   },
   "sh512390": {
@@ -37933,6 +42074,17 @@
         "ratio": 0.86
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.298,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.9
+      },
+      "quality_score": 3
     }
   },
   "sz159267": {
@@ -38034,6 +42186,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.699,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 3
     }
   },
   "sz159837": {
@@ -38124,6 +42287,17 @@
         "ratio": 0.76
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.469,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 3
     }
   },
   "sz159869": {
@@ -38225,6 +42399,17 @@
         "ratio": 0.93
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.933,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.91
+      },
+      "quality_score": 3
     }
   },
   "sh563580": {
@@ -38317,6 +42502,17 @@
         "ratio": 1.17
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.084,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": -1
     }
   },
   "sz159755": {
@@ -38407,6 +42603,17 @@
         "ratio": 0.72
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.681,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.7
+      },
+      "quality_score": 3
     }
   },
   "sh588130": {
@@ -38497,6 +42704,17 @@
         "ratio": 0.91
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.89,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.88
+      },
+      "quality_score": 1
     }
   },
   "sz159861": {
@@ -38590,6 +42808,17 @@
         "ratio": 1.0
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.827,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 3
     }
   },
   "sz159840": {
@@ -38682,6 +42911,17 @@
         "ratio": 0.9
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.553,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.94
+      },
+      "quality_score": 3
     }
   },
   "sh512710": {
@@ -38774,6 +43014,17 @@
         "ratio": 0.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.543,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.74
+      },
+      "quality_score": 1
     }
   },
   "sh512190": {
@@ -38880,6 +43131,17 @@
         "ratio": 0.98
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 2.727,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 0
     }
   },
   "sh517770": {
@@ -38970,6 +43232,17 @@
         "ratio": 0.57
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.761,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.26
+      },
+      "quality_score": 3
     }
   },
   "sz159872": {
@@ -39068,6 +43341,17 @@
         "ratio": 0.82
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.737,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.47
+      },
+      "quality_score": 3
     }
   },
   "sz159616": {
@@ -39156,6 +43440,19 @@
         "score": 0,
         "detail": [],
         "ratio": 1.39
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.731,
+      "total_score": 4,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "连续放量"
+        ],
+        "ratio": 1.35
       },
       "quality_score": 3
     }
@@ -39251,6 +43548,17 @@
         "ratio": 0.93
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.897,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.98
+      },
+      "quality_score": 2
     }
   },
   "sz159865": {
@@ -39339,6 +43647,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.0
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.545,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.11
       },
       "quality_score": 4
     }
@@ -39433,6 +43752,17 @@
         "ratio": 0.73
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.468,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.34
+      },
+      "quality_score": 1
     }
   },
   "sh515250": {
@@ -39528,6 +43858,17 @@
         "ratio": 1.08
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.786,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.08
+      },
+      "quality_score": 3
     }
   },
   "sh562010": {
@@ -39621,6 +43962,17 @@
         "ratio": 0.58
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.667,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.17
+      },
+      "quality_score": 3
     }
   },
   "sz159767": {
@@ -39714,6 +44066,17 @@
         "ratio": 0.47
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.556,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": 3
     }
   },
   "sh516670": {
@@ -39815,6 +44178,17 @@
         "ratio": 1.0
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.614,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.41
+      },
+      "quality_score": 4
     }
   },
   "sz159640": {
@@ -39905,6 +44279,17 @@
         "ratio": 0.8
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.762,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
+      },
+      "quality_score": 3
     }
   },
   "sh512870": {
@@ -40016,6 +44401,21 @@
         "ratio": 0.97
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.3,
+      "total_score": 4,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比4.1x",
+          "显著放量",
+          "⚠️爆量冲高"
+        ],
+        "ratio": 4.14
+      },
+      "quality_score": -1
     }
   },
   "sz159720": {
@@ -40108,6 +44508,17 @@
         "ratio": 0.81
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.544,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.01
+      },
+      "quality_score": 3
     }
   },
   "sh562860": {
@@ -40209,6 +44620,17 @@
         "ratio": 0.94
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.563,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
+      },
+      "quality_score": 3
     }
   },
   "sh510140": {
@@ -40312,6 +44734,17 @@
         "ratio": 0.72
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.958,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.49
+      },
+      "quality_score": 3
     }
   },
   "sz159902": {
@@ -40417,6 +44850,17 @@
         "ratio": 0.8
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 3.649,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.32
+      },
+      "quality_score": 3
     }
   },
   "sz159578": {
@@ -40524,6 +44968,17 @@
         "ratio": 1.66
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.084,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.41
+      },
+      "quality_score": 3
     }
   },
   "sh562520": {
@@ -40637,6 +45092,17 @@
         "ratio": 0.87
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.169,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 3
     }
   },
   "sh562530": {
@@ -40745,6 +45211,17 @@
         "ratio": 0.99
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.235,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
+      },
+      "quality_score": 4
     }
   },
   "sh513100": {
@@ -40846,6 +45323,17 @@
         "ratio": 0.71
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 2.055,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.84
+      },
+      "quality_score": 3
     }
   },
   "sh513730": {
@@ -40947,6 +45435,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.66
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.95,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.0
       },
       "quality_score": 1
     }
@@ -41061,6 +45560,21 @@
         "ratio": 1.79
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.558,
+      "total_score": 7,
+      "volume": {
+        "score": 3,
+        "detail": [
+          "量比2.0x",
+          "显著放量",
+          "连续放量"
+        ],
+        "ratio": 2.01
+      },
+      "quality_score": 3
     }
   },
   "sh560860": {
@@ -41165,6 +45679,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.66
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.166,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.71
       },
       "quality_score": 1
     }
@@ -41275,6 +45800,17 @@
         "ratio": 1.18
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.728,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.4
+      },
+      "quality_score": 3
     }
   },
   "sh513120": {
@@ -41376,6 +45912,17 @@
         "ratio": 0.79
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.22,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.64
+      },
+      "quality_score": -1
     }
   },
   "sz159992": {
@@ -41477,6 +46024,17 @@
         "ratio": 0.74
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.793,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.78
+      },
+      "quality_score": 1
     }
   },
   "sh562800": {
@@ -41583,6 +46141,17 @@
         "ratio": 0.73
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.671,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 3
     }
   },
   "sh515400": {
@@ -41693,6 +46262,17 @@
         "ratio": 1.51
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.748,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": -1
     }
   },
   "sz159851": {
@@ -41798,6 +46378,17 @@
         "ratio": 0.7
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.579,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.68
+      },
+      "quality_score": 0
     }
   },
   "sh561780": {
@@ -41906,6 +46497,17 @@
         "ratio": 1.29
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.322,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
+      },
+      "quality_score": 1
     }
   },
   "sh530530": {
@@ -42015,6 +46617,20 @@
         "ratio": 1.44
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.915,
+      "total_score": 4,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.7x",
+          "连续放量"
+        ],
+        "ratio": 1.66
+      },
+      "quality_score": 3
     }
   },
   "sz159745": {
@@ -42127,6 +46743,17 @@
         "ratio": 0.5
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.486,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 3
     }
   },
   "sz159046": {
@@ -42228,6 +46855,17 @@
         "ratio": 1.01
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.902,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.26
+      },
+      "quality_score": 3
     }
   },
   "sz159036": {
@@ -42329,6 +46967,17 @@
         "ratio": 0.91
       },
       "quality_score": 2
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.862,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 1
     }
   },
   "sh515580": {
@@ -42430,6 +47079,17 @@
         "ratio": 0.99
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 1.159,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
+      },
+      "quality_score": 1
     }
   },
   "sz159728": {
@@ -42534,6 +47194,17 @@
         "ratio": 0.38
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.703,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 3
     }
   },
   "sz159528": {
@@ -42648,6 +47319,17 @@
         "ratio": 0.99
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.704,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": 1
     }
   },
   "sz159662": {
@@ -42749,6 +47431,17 @@
         "ratio": 1.0
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.99,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.07
+      },
+      "quality_score": 2
     }
   },
   "sz159666": {
@@ -42837,6 +47530,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.81
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.991,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.97
       },
       "quality_score": 4
     }
@@ -42943,6 +47647,19 @@
         "ratio": 1.09
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.2,
+      "total_score": 4,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.6x"
+        ],
+        "ratio": 1.55
+      },
+      "quality_score": 3
     }
   },
   "sh516320": {
@@ -43038,6 +47755,17 @@
         "ratio": 0.59
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.732,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.21
+      },
+      "quality_score": 1
     }
   },
   "sz159825": {
@@ -43126,6 +47854,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.98
+      },
+      "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.73,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.05
       },
       "quality_score": 4
     }
@@ -43218,6 +47957,17 @@
         "ratio": 1.07
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.792,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.56
+      },
+      "quality_score": 3
     }
   },
   "sh516520": {
@@ -43308,6 +48058,17 @@
         "ratio": 1.0
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.887,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.68
+      },
+      "quality_score": 3
     }
   },
   "sz159628": {
@@ -43409,6 +48170,17 @@
         "ratio": 1.07
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.125,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.58
+      },
+      "quality_score": 3
     }
   },
   "sz159552": {
@@ -43512,6 +48284,17 @@
         "ratio": 0.8
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.844,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.62
+      },
+      "quality_score": 3
     }
   },
   "sz159680": {
@@ -43615,6 +48398,17 @@
         "ratio": 0.79
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.365,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.76
+      },
+      "quality_score": 3
     }
   },
   "sz159792": {
@@ -43714,6 +48508,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.82
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.46,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
       },
       "quality_score": 3
     }
@@ -43817,6 +48622,17 @@
         "ratio": 0.92
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号（K线质量差）",
+      "price": 0.862,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
+      },
+      "quality_score": 1
     }
   },
   "sh513770": {
@@ -43916,6 +48732,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.9
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.281,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
       },
       "quality_score": 3
     }
@@ -44019,6 +48846,19 @@
         "ratio": 0.93
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.461,
+      "total_score": 4,
+      "volume": {
+        "score": 1,
+        "detail": [
+          "量比1.8x"
+        ],
+        "ratio": 1.8
+      },
+      "quality_score": 1
     }
   },
   "sh513400": {
@@ -44120,6 +48960,17 @@
         "ratio": 0.71
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.219,
+      "total_score": 0,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
+      },
+      "quality_score": 3
     }
   },
   "sz159206": {
@@ -44221,6 +49072,17 @@
         "ratio": 0.89
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.079,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
+      },
+      "quality_score": 1
     }
   },
   "sz159691": {
@@ -44320,6 +49182,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.19
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.13,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.72
       },
       "quality_score": 3
     }
@@ -44423,6 +49296,17 @@
         "ratio": 0.94
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.14,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
+      },
+      "quality_score": 1
     }
   },
   "sh520550": {
@@ -44524,6 +49408,17 @@
         "ratio": 1.32
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.038,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.38
+      },
+      "quality_score": 1
     }
   },
   "sh560710": {
@@ -44623,6 +49518,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.09
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.845,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.53
       },
       "quality_score": 1
     }
@@ -44726,6 +49632,17 @@
         "ratio": 0.21
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.573,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.59
+      },
+      "quality_score": 3
     }
   },
   "sh516570": {
@@ -44827,6 +49744,17 @@
         "ratio": 0.76
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.892,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.8
+      },
+      "quality_score": 1
     }
   },
   "sz159209": {
@@ -44928,6 +49856,17 @@
         "ratio": 1.01
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.081,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.14
+      },
+      "quality_score": 2
     }
   },
   "sh515210": {
@@ -45029,6 +49968,17 @@
         "ratio": 1.04
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.009,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.85
+      },
+      "quality_score": 1
     }
   },
   "sz159743": {
@@ -45128,6 +50078,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.73
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.115,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.83
       },
       "quality_score": 3
     }
@@ -45231,6 +50192,17 @@
         "ratio": 1.16
       },
       "quality_score": 4
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.28,
+      "total_score": 5,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.27
+      },
+      "quality_score": 1
     }
   },
   "sz159976": {
@@ -45336,6 +50308,17 @@
         "ratio": 0.05
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.153,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.01
+      },
+      "quality_score": 3
     }
   },
   "sh563990": {
@@ -45440,6 +50423,17 @@
         "score": 0,
         "detail": [],
         "ratio": 1.07
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 1.211,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.03
       },
       "quality_score": 3
     }
@@ -45548,6 +50542,17 @@
         "ratio": 1.15
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 1.194,
+      "total_score": 6,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.95
+      },
+      "quality_score": 1
     }
   },
   "sz159392": {
@@ -45653,6 +50658,17 @@
         "ratio": 0.86
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.768,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.69
+      },
+      "quality_score": 3
     }
   },
   "sz159859": {
@@ -45741,6 +50757,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.89
+      },
+      "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.352,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.99
       },
       "quality_score": 1
     }
@@ -45833,6 +50860,17 @@
         "ratio": 0.91
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单（K线质量差）",
+      "price": 0.742,
+      "total_score": 4,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.66
+      },
+      "quality_score": 1
     }
   },
   "sh512580": {
@@ -45923,6 +50961,17 @@
         "ratio": 0.87
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.942,
+      "total_score": 2,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 1.02
+      },
+      "quality_score": 3
     }
   },
   "sh562910": {
@@ -46013,6 +51062,17 @@
         "ratio": 0.62
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.662,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.51
+      },
+      "quality_score": 3
     }
   },
   "sz159883": {
@@ -46105,6 +51165,20 @@
         "ratio": 1.68
       },
       "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 0.437,
+      "total_score": 6,
+      "volume": {
+        "score": 2,
+        "detail": [
+          "量比1.7x",
+          "连续放量"
+        ],
+        "ratio": 1.68
+      },
+      "quality_score": 4
     }
   },
   "sz159910": {
@@ -46193,6 +51267,17 @@
         "score": 0,
         "detail": [],
         "ratio": 0.57
+      },
+      "quality_score": 3
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 2.17,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.75
       },
       "quality_score": 3
     }
@@ -46285,6 +51370,17 @@
         "ratio": 1.2
       },
       "quality_score": 1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 0.954,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.94
+      },
+      "quality_score": 3
     }
   },
   "sz159565": {
@@ -46375,6 +51471,17 @@
         "ratio": 0.82
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "观察名单",
+      "price": 1.173,
+      "total_score": 3,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.86
+      },
+      "quality_score": 3
     }
   },
   "sz159530": {
@@ -46467,6 +51574,17 @@
         "ratio": 0.93
       },
       "quality_score": 0
+    },
+    "2026-12-11": {
+      "status": "启动信号",
+      "price": 1.285,
+      "total_score": 7,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.77
+      },
+      "quality_score": 4
     }
   },
   "sz158027": {
@@ -46538,6 +51656,17 @@
         "ratio": 0.78
       },
       "quality_score": -1
+    },
+    "2026-12-11": {
+      "status": "无信号",
+      "price": 0.768,
+      "total_score": 1,
+      "volume": {
+        "score": 0,
+        "detail": [],
+        "ratio": 0.81
+      },
+      "quality_score": 1
     }
   }
 }
