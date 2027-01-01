@@ -325,7 +325,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.36,
+    "price": 1.355,
     "change_pct": 4.55,
     "total_score": 10,
     "quality_score": 3,
@@ -351,14 +351,14 @@
       "detail": [
         "MACD金叉",
         "红柱放大",
-        "RSI(63)未超买"
+        "RSI(62)未超买"
       ],
       "macd": {
-        "dif": -0.012,
-        "dea": -0.0169,
-        "macd": 0.0098
+        "dif": -0.0124,
+        "dea": -0.017,
+        "macd": 0.0091
       },
-      "rsi": 63.3
+      "rsi": 62.1
     },
     "fund": {
       "score": 1,
@@ -376,7 +376,7 @@
       "score": 3,
       "warnings": []
     },
-    "ma20": 1.316,
+    "ma20": 1.315,
     "ma60": 1.381,
     "code": "sh512400",
     "name": "有色金属ETF南方",
@@ -642,7 +642,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.13,
+    "price": 1.131,
     "change_pct": -0.62,
     "total_score": 10,
     "quality_score": 2,
@@ -671,11 +671,11 @@
         "RSI(65)未超买"
       ],
       "macd": {
-        "dif": 0.0102,
+        "dif": 0.0103,
         "dea": 0.0079,
-        "macd": 0.0046
+        "macd": 0.0047
       },
-      "rsi": 64.6
+      "rsi": 65.3
     },
     "fund": {
       "score": 1,
@@ -2245,7 +2245,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.26,
+    "price": 1.259,
     "change_pct": -1.1,
     "total_score": 9,
     "quality_score": 2,
@@ -2270,14 +2270,14 @@
       "score": 2,
       "detail": [
         "MACD金叉",
-        "RSI(57)未超买"
+        "RSI(56)未超买"
       ],
       "macd": {
-        "dif": 0.0045,
+        "dif": 0.0044,
         "dea": 0.0019,
-        "macd": 0.0051
+        "macd": 0.005
       },
-      "rsi": 56.8
+      "rsi": 56.2
     },
     "fund": {
       "score": 1,
@@ -2556,8 +2556,8 @@
     "price": 1.55,
     "change_pct": -0.64,
     "total_score": 9,
-    "quality_score": 0,
-    "status": "观察名单（K线质量差）",
+    "quality_score": 2,
+    "status": "启动信号",
     "trend": {
       "score": 4,
       "detail": [
@@ -2599,10 +2599,9 @@
       ]
     },
     "quality": {
-      "score": 0,
+      "score": 2,
       "warnings": [
-        "冲高回落",
-        "长上影"
+        "冲高回落"
       ]
     },
     "ma20": 1.526,
@@ -2611,8 +2610,7 @@
     "name": "红利低波50ETF南方",
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": [
-      "冲高回落",
-      "长上影"
+      "冲高回落"
     ]
   },
   {
@@ -3050,7 +3048,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 2.89,
+    "price": 2.893,
     "change_pct": 0.59,
     "total_score": 8,
     "quality_score": 4,
@@ -3073,14 +3071,14 @@
       "detail": [
         "MACD金叉",
         "红柱放大",
-        "RSI(56)未超买"
+        "RSI(57)未超买"
       ],
       "macd": {
-        "dif": -0.0019,
-        "dea": -0.0042,
-        "macd": 0.0046
+        "dif": -0.0016,
+        "dea": -0.0041,
+        "macd": 0.005
       },
-      "rsi": 56.4
+      "rsi": 57.2
     },
     "fund": {
       "score": 1,
@@ -3107,7 +3105,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 4.07,
+    "price": 4.067,
     "change_pct": 0.87,
     "total_score": 8,
     "quality_score": 3,
@@ -3131,14 +3129,14 @@
       "detail": [
         "MACD金叉",
         "红柱放大",
-        "RSI(51)未超买"
+        "RSI(50)未超买"
       ],
       "macd": {
-        "dif": -0.0247,
+        "dif": -0.025,
         "dea": -0.0273,
-        "macd": 0.0051
+        "macd": 0.0047
       },
-      "rsi": 50.6
+      "rsi": 50.0
     },
     "fund": {
       "score": 1,
@@ -3279,7 +3277,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.2,
+    "price": 1.196,
     "change_pct": 0.93,
     "total_score": 8,
     "quality_score": 4,
@@ -3302,14 +3300,14 @@
       "detail": [
         "MACD金叉",
         "红柱放大",
-        "RSI(64)未超买"
+        "RSI(63)未超买"
       ],
       "macd": {
-        "dif": 0.0081,
-        "dea": 0.0063,
-        "macd": 0.0037
+        "dif": 0.0078,
+        "dea": 0.0062,
+        "macd": 0.0032
       },
-      "rsi": 64.2
+      "rsi": 63.2
     },
     "fund": {
       "score": 1,
@@ -3576,11 +3574,11 @@
   },
   {
     "date": "2026-12-31",
-    "price": 3.52,
+    "price": 3.519,
     "change_pct": -0.62,
     "total_score": 8,
-    "quality_score": 2,
-    "status": "启动信号",
+    "quality_score": 0,
+    "status": "观察名单（K线质量差）",
     "trend": {
       "score": 4,
       "detail": [
@@ -3602,11 +3600,11 @@
         "RSI(68)未超买"
       ],
       "macd": {
-        "dif": 0.0277,
+        "dif": 0.0276,
         "dea": 0.0194,
-        "macd": 0.0165
+        "macd": 0.0164
       },
-      "rsi": 68.2
+      "rsi": 68.0
     },
     "fund": {
       "score": 1,
@@ -3621,9 +3619,10 @@
       ]
     },
     "quality": {
-      "score": 2,
+      "score": 0,
       "warnings": [
-        "冲高回落"
+        "冲高回落",
+        "长上影"
       ]
     },
     "ma20": 3.452,
@@ -3632,7 +3631,8 @@
     "name": "红利ETF华泰柏瑞",
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": [
-      "冲高回落"
+      "冲高回落",
+      "长上影"
     ]
   },
   {
@@ -3755,8 +3755,8 @@
     "price": 1.58,
     "change_pct": -0.32,
     "total_score": 8,
-    "quality_score": 2,
-    "status": "启动信号",
+    "quality_score": 0,
+    "status": "观察名单（K线质量差）",
     "trend": {
       "score": 4,
       "detail": [
@@ -3778,7 +3778,7 @@
         "RSI(66)未超买"
       ],
       "macd": {
-        "dif": 0.0096,
+        "dif": 0.0095,
         "dea": 0.0069,
         "macd": 0.0052
       },
@@ -3797,9 +3797,10 @@
       ]
     },
     "quality": {
-      "score": 2,
+      "score": 0,
       "warnings": [
-        "冲高回落"
+        "冲高回落",
+        "长上影"
       ]
     },
     "ma20": 1.556,
@@ -3808,7 +3809,8 @@
     "name": "中证红利ETF招商",
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": [
-      "冲高回落"
+      "冲高回落",
+      "长上影"
     ]
   },
   {
@@ -3996,11 +3998,11 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.25,
+    "price": 1.251,
     "change_pct": -0.4,
     "total_score": 8,
-    "quality_score": 2,
-    "status": "启动信号",
+    "quality_score": 0,
+    "status": "观察名单（K线质量差）",
     "trend": {
       "score": 4,
       "detail": [
@@ -4021,14 +4023,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(54)未超买"
+        "RSI(55)未超买"
       ],
       "macd": {
-        "dif": 0.0121,
+        "dif": 0.0122,
         "dea": 0.0124,
-        "macd": -0.0006
+        "macd": -0.0004
       },
-      "rsi": 54.4
+      "rsi": 54.8
     },
     "fund": {
       "score": 1,
@@ -4043,18 +4045,20 @@
       ]
     },
     "quality": {
-      "score": 2,
+      "score": 0,
       "warnings": [
-        "冲高回落"
+        "冲高回落",
+        "长上影"
       ]
     },
-    "ma20": 1.238,
+    "ma20": 1.239,
     "ma60": 1.203,
     "code": "sz159207",
     "name": "高股息ETF广发",
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": [
-      "冲高回落"
+      "冲高回落",
+      "长上影"
     ]
   },
   {
@@ -4118,6 +4122,64 @@
     "warnings": [
       "贴压力位未有效突破"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 0.392,
+    "change_pct": 1.82,
+    "total_score": 8,
+    "quality_score": 4,
+    "status": "启动信号",
+    "trend": {
+      "score": 4,
+      "detail": [
+        "站上MA20",
+        "MA20上行",
+        "MA20>MA60",
+        "站上MA60"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.35
+    },
+    "momentum": {
+      "score": 3,
+      "detail": [
+        "MACD金叉",
+        "红柱放大",
+        "RSI(55)未超买"
+      ],
+      "macd": {
+        "dif": 0.0006,
+        "dea": 0.0004,
+        "macd": 0.0003
+      },
+      "rsi": 55.0
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长12392.5%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-1.75%"
+      ]
+    },
+    "quality": {
+      "score": 4,
+      "warnings": []
+    },
+    "ma20": 0.385,
+    "ma60": 0.381,
+    "code": "sh512010",
+    "name": "医药ETF易方达",
+    "confirmation": "✅ 已确认启动 (T+2)",
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -4992,65 +5054,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.76,
-    "change_pct": 0.8,
-    "total_score": 8,
-    "quality_score": 4,
-    "status": "启动信号",
-    "trend": {
-      "score": 3,
-      "detail": [
-        "站上MA20",
-        "MA20上行",
-        "站上MA60"
-      ]
-    },
-    "volume": {
-      "score": 1,
-      "detail": [
-        "连续放量"
-      ],
-      "ratio": 1.42
-    },
-    "momentum": {
-      "score": 3,
-      "detail": [
-        "MACD金叉",
-        "红柱放大",
-        "RSI(62)未超买"
-      ],
-      "macd": {
-        "dif": -0.0012,
-        "dea": -0.0033,
-        "macd": 0.0041
-      },
-      "rsi": 61.8
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长10900.7%"
-      ]
-    },
-    "premium": {
-      "score": 0,
-      "detail": [
-        "折价-0.66%"
-      ]
-    },
-    "quality": {
-      "score": 4,
-      "warnings": []
-    },
-    "ma20": 0.745,
-    "ma60": 0.751,
-    "code": "sh512070",
-    "name": "证券保险ETF易方达",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
     "price": 0.574,
     "change_pct": 1.59,
     "total_score": 8,
@@ -5233,7 +5236,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 3.7,
+    "price": 3.703,
     "change_pct": 0.93,
     "total_score": 7,
     "quality_score": 4,
@@ -5258,11 +5261,11 @@
         "RSI(54)未超买"
       ],
       "macd": {
-        "dif": -0.0069,
+        "dif": -0.0067,
         "dea": -0.0086,
-        "macd": 0.0034
+        "macd": 0.0038
       },
-      "rsi": 53.6
+      "rsi": 54.4
     },
     "fund": {
       "score": 1,
@@ -5739,7 +5742,7 @@
         "RSI(64)未超买"
       ],
       "macd": {
-        "dif": -0.007,
+        "dif": -0.0071,
         "dea": -0.0167,
         "macd": 0.0193
       },
@@ -7312,6 +7315,64 @@
   },
   {
     "date": "2026-12-31",
+    "price": 0.755,
+    "change_pct": 0.8,
+    "total_score": 7,
+    "quality_score": 4,
+    "status": "启动信号",
+    "trend": {
+      "score": 2,
+      "detail": [
+        "站上MA20",
+        "站上MA60"
+      ]
+    },
+    "volume": {
+      "score": 1,
+      "detail": [
+        "连续放量"
+      ],
+      "ratio": 1.42
+    },
+    "momentum": {
+      "score": 3,
+      "detail": [
+        "MACD金叉",
+        "红柱放大",
+        "RSI(58)未超买"
+      ],
+      "macd": {
+        "dif": -0.0016,
+        "dea": -0.0034,
+        "macd": 0.0035
+      },
+      "rsi": 58.0
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长10900.7%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-0.66%"
+      ]
+    },
+    "quality": {
+      "score": 4,
+      "warnings": []
+    },
+    "ma20": 0.744,
+    "ma60": 0.751,
+    "code": "sh512070",
+    "name": "证券保险ETF易方达",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
     "price": 1.354,
     "change_pct": 3.99,
     "total_score": 7,
@@ -7781,7 +7842,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 2.18,
+    "price": 2.181,
     "change_pct": -1.18,
     "total_score": 6,
     "quality_score": 1,
@@ -7805,11 +7866,11 @@
         "RSI(69)未超买"
       ],
       "macd": {
-        "dif": 0.0157,
+        "dif": 0.0158,
         "dea": 0.0074,
-        "macd": 0.0165
+        "macd": 0.0166
       },
-      "rsi": 69.1
+      "rsi": 69.3
     },
     "fund": {
       "score": 1,
@@ -7829,7 +7890,7 @@
         "冲高回落"
       ]
     },
-    "ma20": 2.155,
+    "ma20": 2.156,
     "ma60": 2.202,
     "code": "sh513100",
     "name": "纳指ETF国泰",
@@ -8536,10 +8597,10 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.39,
-    "change_pct": 1.82,
+    "price": 0.924,
+    "change_pct": -1.7,
     "total_score": 6,
-    "quality_score": 4,
+    "quality_score": 2,
     "status": "启动信号",
     "trend": {
       "score": 4,
@@ -8551,44 +8612,52 @@
       ]
     },
     "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.35
-    },
-    "momentum": {
       "score": 1,
       "detail": [
-        "RSI(53)未超买"
+        "连续放量"
+      ],
+      "ratio": 1.37
+    },
+    "momentum": {
+      "score": 2,
+      "detail": [
+        "MACD金叉",
+        "RSI(61)未超买"
       ],
       "macd": {
-        "dif": 0.0004,
-        "dea": 0.0004,
-        "macd": 0.0
+        "dif": 0.0072,
+        "dea": 0.004,
+        "macd": 0.0064
       },
-      "rsi": 52.6
+      "rsi": 60.8
     },
     "fund": {
       "score": 1,
       "detail": [
-        "份额增长12392.5%"
+        "份额增长12633.3%"
       ]
     },
     "premium": {
-      "score": 0,
+      "score": -1,
       "detail": [
-        "折价-1.75%"
+        "⚠️高溢价+0.65%"
       ]
     },
     "quality": {
-      "score": 4,
-      "warnings": []
+      "score": 2,
+      "warnings": [
+        "冲高回落"
+      ]
     },
-    "ma20": 0.385,
-    "ma60": 0.381,
-    "code": "sh512010",
-    "name": "医药ETF易方达",
+    "ma20": 0.905,
+    "ma60": 0.894,
+    "code": "sh512800",
+    "name": "银行ETF华宝",
     "confirmation": "✅ 已确认启动 (T+2)",
-    "warnings": []
+    "warnings": [
+      "冲高回落",
+      "高溢价+0.65%"
+    ]
   },
   {
     "date": "2026-12-31",
@@ -9479,7 +9548,7 @@
     "price": 0.48,
     "change_pct": 0.21,
     "total_score": 6,
-    "quality_score": 3,
+    "quality_score": 4,
     "status": "启动信号",
     "trend": {
       "score": 4,
@@ -9520,7 +9589,7 @@
       ]
     },
     "quality": {
-      "score": 3,
+      "score": 4,
       "warnings": []
     },
     "ma20": 0.473,
@@ -9821,11 +9890,11 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.95,
+    "price": 0.954,
     "change_pct": 0.42,
     "total_score": 6,
-    "quality_score": 1,
-    "status": "观察名单（K线质量差）",
+    "quality_score": 3,
+    "status": "启动信号",
     "trend": {
       "score": 2,
       "detail": [
@@ -9842,14 +9911,14 @@
       "score": 2,
       "detail": [
         "MACD金叉",
-        "RSI(64)未超买"
+        "RSI(66)未超买"
       ],
       "macd": {
-        "dif": 0.0007,
-        "dea": -0.0026,
-        "macd": 0.0065
+        "dif": 0.001,
+        "dea": -0.0025,
+        "macd": 0.007
       },
-      "rsi": 64.1
+      "rsi": 65.9
     },
     "fund": {
       "score": 1,
@@ -9864,19 +9933,15 @@
       ]
     },
     "quality": {
-      "score": 1,
-      "warnings": [
-        "冲高回落"
-      ]
+      "score": 3,
+      "warnings": []
     },
     "ma20": 0.937,
     "ma60": 0.958,
     "code": "sh510900",
     "name": "恒生中国企业ETF易方达",
     "confirmation": "观察中",
-    "warnings": [
-      "冲高回落"
-    ]
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -10520,6 +10585,63 @@
   },
   {
     "date": "2026-12-31",
+    "price": 0.462,
+    "change_pct": 0.87,
+    "total_score": 6,
+    "quality_score": 3,
+    "status": "启动信号",
+    "trend": {
+      "score": 1,
+      "detail": [
+        "站上MA20"
+      ]
+    },
+    "volume": {
+      "score": 1,
+      "detail": [
+        "连续放量"
+      ],
+      "ratio": 1.45
+    },
+    "momentum": {
+      "score": 3,
+      "detail": [
+        "MACD金叉",
+        "红柱放大",
+        "RSI(50)未超买"
+      ],
+      "macd": {
+        "dif": -0.003,
+        "dea": -0.0037,
+        "macd": 0.0015
+      },
+      "rsi": 50.0
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长11588.6%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-1.07%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 0.46,
+    "ma60": 0.472,
+    "code": "sh512000",
+    "name": "券商ETF华宝",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
     "price": 1.381,
     "change_pct": 0.44,
     "total_score": 6,
@@ -10580,70 +10702,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.92,
-    "change_pct": -1.7,
-    "total_score": 6,
-    "quality_score": 2,
-    "status": "启动信号",
-    "trend": {
-      "score": 4,
-      "detail": [
-        "站上MA20",
-        "MA20上行",
-        "MA20>MA60",
-        "站上MA60"
-      ]
-    },
-    "volume": {
-      "score": 1,
-      "detail": [
-        "连续放量"
-      ],
-      "ratio": 1.37
-    },
-    "momentum": {
-      "score": 2,
-      "detail": [
-        "MACD金叉",
-        "RSI(58)未超买"
-      ],
-      "macd": {
-        "dif": 0.0069,
-        "dea": 0.0039,
-        "macd": 0.0059
-      },
-      "rsi": 58.5
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长12633.3%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+0.65%"
-      ]
-    },
-    "quality": {
-      "score": 2,
-      "warnings": [
-        "冲高回落"
-      ]
-    },
-    "ma20": 0.905,
-    "ma60": 0.893,
-    "code": "sh512800",
-    "name": "银行ETF华宝",
-    "confirmation": "❌ 跌破支撑，已失效",
-    "warnings": [
-      "冲高回落",
-      "高溢价+0.65%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 0.928,
     "change_pct": 0.76,
     "total_score": 5,
@@ -10694,6 +10752,61 @@
     "ma60": 0.94,
     "code": "sh560050",
     "name": "中国A50ETF汇添富",
+    "confirmation": "✅ 已确认启动 (T+2)",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.718,
+    "change_pct": 0.82,
+    "total_score": 5,
+    "quality_score": 3,
+    "status": "启动信号",
+    "trend": {
+      "score": 1,
+      "detail": [
+        "站上MA20"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.17
+    },
+    "momentum": {
+      "score": 3,
+      "detail": [
+        "MACD金叉",
+        "红柱放大",
+        "RSI(46)未超买"
+      ],
+      "macd": {
+        "dif": -0.0095,
+        "dea": -0.0098,
+        "macd": 0.0005
+      },
+      "rsi": 45.7
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长10127.3%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-0.52%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.715,
+    "ma60": 1.737,
+    "code": "sh512090",
+    "name": "MSCIA股ETF易方达",
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": []
   },
@@ -10756,61 +10869,6 @@
     "warnings": [
       "高溢价+1.01%"
     ]
-  },
-  {
-    "date": "2026-12-31",
-    "price": 1.718,
-    "change_pct": 0.82,
-    "total_score": 5,
-    "quality_score": 3,
-    "status": "启动信号",
-    "trend": {
-      "score": 1,
-      "detail": [
-        "站上MA20"
-      ]
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.17
-    },
-    "momentum": {
-      "score": 3,
-      "detail": [
-        "MACD金叉",
-        "红柱放大",
-        "RSI(46)未超买"
-      ],
-      "macd": {
-        "dif": -0.0095,
-        "dea": -0.0098,
-        "macd": 0.0005
-      },
-      "rsi": 45.7
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长10127.3%"
-      ]
-    },
-    "premium": {
-      "score": 0,
-      "detail": [
-        "折价-0.52%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.715,
-    "ma60": 1.737,
-    "code": "sh512090",
-    "name": "MSCIA股ETF易方达",
-    "confirmation": "✅ 已确认启动 (T+2)",
-    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -11355,7 +11413,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.4,
+    "price": 1.403,
     "change_pct": -0.99,
     "total_score": 5,
     "quality_score": 2,
@@ -11378,14 +11436,14 @@
       "score": 2,
       "detail": [
         "MACD金叉",
-        "RSI(60)未超买"
+        "RSI(61)未超买"
       ],
       "macd": {
-        "dif": 0.0069,
+        "dif": 0.0071,
         "dea": 0.0023,
-        "macd": 0.0092
+        "macd": 0.0096
       },
-      "rsi": 59.6
+      "rsi": 60.9
     },
     "fund": {
       "score": 1,
@@ -13080,7 +13138,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.81,
+    "price": 1.813,
     "change_pct": 1.91,
     "total_score": 5,
     "quality_score": 3,
@@ -13102,11 +13160,11 @@
         "RSI(48)未超买"
       ],
       "macd": {
-        "dif": -0.032,
-        "dea": -0.0344,
-        "macd": 0.0048
+        "dif": -0.0318,
+        "dea": -0.0343,
+        "macd": 0.0052
       },
-      "rsi": 47.6
+      "rsi": 48.2
     },
     "fund": {
       "score": 1,
@@ -13133,7 +13191,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.57,
+    "price": 0.565,
     "change_pct": 2.17,
     "total_score": 5,
     "quality_score": 3,
@@ -13154,14 +13212,14 @@
       "detail": [
         "MACD金叉",
         "红柱放大",
-        "RSI(67)未超买"
+        "RSI(64)未超买"
       ],
       "macd": {
-        "dif": -0.0031,
+        "dif": -0.0035,
         "dea": -0.0065,
-        "macd": 0.0068
+        "macd": 0.0061
       },
-      "rsi": 66.7
+      "rsi": 64.5
     },
     "fund": {
       "score": 1,
@@ -13183,61 +13241,6 @@
     "ma60": 0.577,
     "code": "sh512710",
     "name": "军工龙头ETF富国",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 0.46,
-    "change_pct": 0.87,
-    "total_score": 5,
-    "quality_score": 2,
-    "status": "启动信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 1,
-      "detail": [
-        "连续放量"
-      ],
-      "ratio": 1.45
-    },
-    "momentum": {
-      "score": 3,
-      "detail": [
-        "MACD金叉",
-        "红柱放大",
-        "RSI(45)未超买"
-      ],
-      "macd": {
-        "dif": -0.0032,
-        "dea": -0.0038,
-        "macd": 0.0013
-      },
-      "rsi": 45.0
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长11588.6%"
-      ]
-    },
-    "premium": {
-      "score": 0,
-      "detail": [
-        "折价-1.07%"
-      ]
-    },
-    "quality": {
-      "score": 2,
-      "warnings": []
-    },
-    "ma20": 0.46,
-    "ma60": 0.472,
-    "code": "sh512000",
-    "name": "券商ETF华宝",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -13694,64 +13697,6 @@
     "confirmation": "✅ 已确认启动 (T+2)",
     "warnings": [
       "高溢价+1.09%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
-    "price": 0.42,
-    "change_pct": 0.24,
-    "total_score": 4,
-    "quality_score": 3,
-    "status": "启动信号",
-    "trend": {
-      "score": 2,
-      "detail": [
-        "站上MA20",
-        "MA20上行"
-      ]
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.73
-    },
-    "momentum": {
-      "score": 3,
-      "detail": [
-        "MACD金叉",
-        "红柱放大",
-        "RSI(55)未超买"
-      ],
-      "macd": {
-        "dif": -0.0027,
-        "dea": -0.0038,
-        "macd": 0.0024
-      },
-      "rsi": 54.5
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5678.8%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+1.71%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 0.416,
-    "ma60": 0.434,
-    "code": "sz159636",
-    "name": "港股通科技30ETF工银",
-    "confirmation": "✅ 已确认启动 (T+2)",
-    "warnings": [
-      "高溢价+1.71%"
     ]
   },
   {
@@ -14689,11 +14634,11 @@
   },
   {
     "date": "2026-12-31",
-    "price": 2.55,
+    "price": 2.554,
     "change_pct": -1.05,
     "total_score": 4,
-    "quality_score": 1,
-    "status": "观察名单（K线质量差）",
+    "quality_score": 3,
+    "status": "启动信号",
     "trend": {
       "score": 0,
       "detail": []
@@ -14707,14 +14652,14 @@
       "score": 2,
       "detail": [
         "MACD金叉",
-        "RSI(54)未超买"
+        "RSI(55)未超买"
       ],
       "macd": {
-        "dif": 0.0029,
+        "dif": 0.0032,
         "dea": -0.0021,
-        "macd": 0.0101
+        "macd": 0.0106
       },
-      "rsi": 54.1
+      "rsi": 54.9
     },
     "fund": {
       "score": 1,
@@ -14729,19 +14674,15 @@
       ]
     },
     "quality": {
-      "score": 1,
-      "warnings": [
-        "冲高回落"
-      ]
+      "score": 3,
+      "warnings": []
     },
     "ma20": 2.556,
     "ma60": 2.597,
     "code": "sh513500",
     "name": "标普500ETF博时",
     "confirmation": "观察中",
-    "warnings": [
-      "冲高回落"
-    ]
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -15352,7 +15293,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.34,
+    "price": 0.342,
     "change_pct": 2.4,
     "total_score": 4,
     "quality_score": 4,
@@ -15374,14 +15315,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(51)未超买"
+        "RSI(53)未超买"
       ],
       "macd": {
-        "dif": 0.0007,
+        "dif": 0.0009,
         "dea": 0.0009,
-        "macd": -0.0004
+        "macd": -0.0001
       },
-      "rsi": 51.1
+      "rsi": 53.2
     },
     "fund": {
       "score": 1,
@@ -15738,7 +15679,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.74,
+    "price": 0.735,
     "change_pct": 0.41,
     "total_score": 4,
     "quality_score": 4,
@@ -15760,14 +15701,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(46)未超买"
+        "RSI(42)未超买"
       ],
       "macd": {
-        "dif": 0.006,
-        "dea": 0.0074,
-        "macd": -0.0028
+        "dif": 0.0056,
+        "dea": 0.0073,
+        "macd": -0.0034
       },
-      "rsi": 45.9
+      "rsi": 42.5
     },
     "fund": {
       "score": 1,
@@ -16015,6 +15956,63 @@
   },
   {
     "date": "2026-12-31",
+    "price": 0.416,
+    "change_pct": 0.24,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 2,
+      "detail": [
+        "站上MA20",
+        "MA20上行"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.73
+    },
+    "momentum": {
+      "score": 2,
+      "detail": [
+        "MACD金叉",
+        "RSI(52)未超买"
+      ],
+      "macd": {
+        "dif": -0.003,
+        "dea": -0.0039,
+        "macd": 0.0019
+      },
+      "rsi": 51.6
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长5678.8%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+1.71%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 0.416,
+    "ma60": 0.434,
+    "code": "sz159636",
+    "name": "港股通科技30ETF工银",
+    "confirmation": "✅ 已确认启动 (T+2)",
+    "warnings": [
+      "高溢价+1.71%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
     "price": 1.172,
     "change_pct": 0.17,
     "total_score": 3,
@@ -16242,6 +16240,63 @@
   },
   {
     "date": "2026-12-31",
+    "price": 1.029,
+    "change_pct": 1.28,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 1,
+      "detail": [
+        "站上MA20"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.25
+    },
+    "momentum": {
+      "score": 3,
+      "detail": [
+        "MACD金叉",
+        "红柱放大",
+        "RSI(49)未超买"
+      ],
+      "macd": {
+        "dif": -0.0073,
+        "dea": -0.0076,
+        "macd": 0.0006
+      },
+      "rsi": 49.3
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长12617.9%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+0.59%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.025,
+    "ma60": 1.044,
+    "code": "sz159338",
+    "name": "中证A500ETF国泰",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+0.59%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
     "price": 1.103,
     "change_pct": 2.41,
     "total_score": 3,
@@ -16290,108 +16345,6 @@
     "ma60": 1.156,
     "code": "sz159628",
     "name": "国证2000ETF万家",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 2.45,
-    "change_pct": 2.12,
-    "total_score": 3,
-    "quality_score": 3,
-    "status": "观察名单",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.86
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(44)未超买"
-      ],
-      "macd": {
-        "dif": -0.0283,
-        "dea": -0.0242,
-        "macd": -0.0081
-      },
-      "rsi": 43.6
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5503.8%"
-      ]
-    },
-    "premium": {
-      "score": 1,
-      "detail": [
-        "溢价+0.37%正常"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 2.479,
-    "ma60": 2.56,
-    "code": "sh512100",
-    "name": "中证1000ETF南方",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 6.49,
-    "change_pct": 2.06,
-    "total_score": 3,
-    "quality_score": 3,
-    "status": "观察名单",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.04
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(47)未超买"
-      ],
-      "macd": {
-        "dif": -0.0308,
-        "dea": -0.0226,
-        "macd": -0.0164
-      },
-      "rsi": 47.0
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长7375.3%"
-      ]
-    },
-    "premium": {
-      "score": 1,
-      "detail": [
-        "溢价+0.09%正常"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 6.493,
-    "ma60": 6.552,
-    "code": "sh510500",
-    "name": "中证500ETF南方",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -16454,60 +16407,105 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.029,
-    "change_pct": 1.28,
+    "price": 2.452,
+    "change_pct": 2.12,
     "total_score": 3,
     "quality_score": 3,
     "status": "观察名单",
     "trend": {
-      "score": 1,
-      "detail": [
-        "站上MA20"
-      ]
+      "score": 0,
+      "detail": []
     },
     "volume": {
       "score": 0,
       "detail": [],
-      "ratio": 1.25
+      "ratio": 0.86
     },
     "momentum": {
-      "score": 3,
+      "score": 1,
       "detail": [
-        "MACD金叉",
-        "红柱放大",
-        "RSI(49)未超买"
+        "RSI(44)未超买"
       ],
       "macd": {
-        "dif": -0.0073,
-        "dea": -0.0076,
-        "macd": 0.0006
+        "dif": -0.0282,
+        "dea": -0.0242,
+        "macd": -0.0078
       },
-      "rsi": 49.3
+      "rsi": 43.8
     },
     "fund": {
       "score": 1,
       "detail": [
-        "份额增长12617.9%"
+        "份额增长5503.8%"
       ]
     },
     "premium": {
-      "score": -1,
+      "score": 1,
       "detail": [
-        "⚠️高溢价+0.59%"
+        "溢价+0.37%正常"
       ]
     },
     "quality": {
       "score": 3,
       "warnings": []
     },
-    "ma20": 1.025,
-    "ma60": 1.044,
-    "code": "sz159338",
-    "name": "中证A500ETF国泰",
+    "ma20": 2.479,
+    "ma60": 2.56,
+    "code": "sh512100",
+    "name": "中证1000ETF南方",
     "confirmation": "观察中",
-    "warnings": [
-      "高溢价+0.59%"
-    ]
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 6.491,
+    "change_pct": 2.06,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.04
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(47)未超买"
+      ],
+      "macd": {
+        "dif": -0.0308,
+        "dea": -0.0227,
+        "macd": -0.0162
+      },
+      "rsi": 47.1
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长7375.3%"
+      ]
+    },
+    "premium": {
+      "score": 1,
+      "detail": [
+        "溢价+0.09%正常"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 6.493,
+    "ma60": 6.552,
+    "code": "sh510500",
+    "name": "中证500ETF南方",
+    "confirmation": "观察中",
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -16568,7 +16566,58 @@
   },
   {
     "date": "2026-12-31",
-    "price": 2.24,
+    "price": 3.545,
+    "change_pct": 1.61,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.1
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(44)未超买"
+      ],
+      "macd": {
+        "dif": -0.0307,
+        "dea": -0.0271,
+        "macd": -0.007
+      },
+      "rsi": 43.6
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长9869.0%"
+      ]
+    },
+    "premium": {
+      "score": 1,
+      "detail": [
+        "溢价+0.31%正常"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 3.562,
+    "ma60": 3.639,
+    "code": "sh563330",
+    "name": "A股ETF华泰柏瑞",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 2.243,
     "change_pct": 1.4,
     "total_score": 3,
     "quality_score": 3,
@@ -16588,11 +16637,11 @@
         "RSI(36)未超买"
       ],
       "macd": {
-        "dif": -0.0599,
+        "dif": -0.0597,
         "dea": -0.0564,
-        "macd": -0.007
+        "macd": -0.0066
       },
-      "rsi": 35.8
+      "rsi": 36.3
     },
     "fund": {
       "score": 1,
@@ -16672,58 +16721,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 3.545,
-    "change_pct": 1.61,
-    "total_score": 3,
-    "quality_score": 3,
-    "status": "观察名单",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.1
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(44)未超买"
-      ],
-      "macd": {
-        "dif": -0.0307,
-        "dea": -0.0271,
-        "macd": -0.007
-      },
-      "rsi": 43.6
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长9869.0%"
-      ]
-    },
-    "premium": {
-      "score": 1,
-      "detail": [
-        "溢价+0.31%正常"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 3.562,
-    "ma60": 3.639,
-    "code": "sh563330",
-    "name": "A股ETF华泰柏瑞",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 1.31,
+    "price": 1.311,
     "change_pct": 1.63,
     "total_score": 3,
     "quality_score": 3,
@@ -16742,14 +16740,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(24)未超买"
+        "RSI(25)未超买"
       ],
       "macd": {
-        "dif": -0.0273,
+        "dif": -0.0272,
         "dea": -0.0146,
-        "macd": -0.0255
+        "macd": -0.0254
       },
-      "rsi": 24.5
+      "rsi": 24.8
     },
     "fund": {
       "score": 1,
@@ -16771,6 +16769,57 @@
     "ma60": 1.373,
     "code": "sh588000",
     "name": "科创50ETF华夏",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.258,
+    "change_pct": 2.95,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.63
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(41)未超买"
+      ],
+      "macd": {
+        "dif": -0.0253,
+        "dea": -0.0189,
+        "macd": -0.013
+      },
+      "rsi": 40.8
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长5077.3%"
+      ]
+    },
+    "premium": {
+      "score": 1,
+      "detail": [
+        "溢价+0.48%正常"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.297,
+    "ma60": 1.337,
+    "code": "sh588220",
+    "name": "科创100ETF鹏华",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -16878,58 +16927,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.258,
-    "change_pct": 2.95,
-    "total_score": 3,
-    "quality_score": 3,
-    "status": "观察名单",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.63
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(41)未超买"
-      ],
-      "macd": {
-        "dif": -0.0253,
-        "dea": -0.0189,
-        "macd": -0.013
-      },
-      "rsi": 40.8
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5077.3%"
-      ]
-    },
-    "premium": {
-      "score": 1,
-      "detail": [
-        "溢价+0.48%正常"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.297,
-    "ma60": 1.337,
-    "code": "sh588220",
-    "name": "科创100ETF鹏华",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 2.65,
+    "price": 2.653,
     "change_pct": 0.99,
     "total_score": 3,
     "quality_score": 3,
@@ -16949,11 +16947,11 @@
         "RSI(41)未超买"
       ],
       "macd": {
-        "dif": -0.0457,
+        "dif": -0.0454,
         "dea": -0.0447,
-        "macd": -0.0019
+        "macd": -0.0015
       },
-      "rsi": 40.7
+      "rsi": 41.3
     },
     "fund": {
       "score": 1,
@@ -16972,7 +16970,7 @@
       "warnings": []
     },
     "ma20": 2.686,
-    "ma60": 2.811,
+    "ma60": 2.812,
     "code": "sz159901",
     "name": "深证100ETF易方达",
     "confirmation": "观察中",
@@ -17082,8 +17080,8 @@
   },
   {
     "date": "2026-12-31",
-    "price": 2.52,
-    "change_pct": 2.19,
+    "price": 1.157,
+    "change_pct": 1.85,
     "total_score": 3,
     "quality_score": 3,
     "status": "观察名单",
@@ -17094,40 +17092,40 @@
     "volume": {
       "score": 0,
       "detail": [],
-      "ratio": 1.29
+      "ratio": 0.65
     },
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(44)未超买"
+        "RSI(47)未超买"
       ],
       "macd": {
-        "dif": -0.0283,
-        "dea": -0.0243,
-        "macd": -0.0078
+        "dif": -0.0048,
+        "dea": -0.0026,
+        "macd": -0.0044
       },
-      "rsi": 44.4
+      "rsi": 46.9
     },
     "fund": {
       "score": 1,
       "detail": [
-        "份额增长12115.6%"
+        "份额增长5139.8%"
       ]
     },
     "premium": {
       "score": 1,
       "detail": [
-        "溢价+0.36%正常"
+        "溢价+0.43%正常"
       ]
     },
     "quality": {
       "score": 3,
       "warnings": []
     },
-    "ma20": 2.545,
-    "ma60": 2.626,
-    "code": "sz159845",
-    "name": "中证1000ETF华夏",
+    "ma20": 1.164,
+    "ma60": 1.18,
+    "code": "sh562520",
+    "name": "中证1000成长ETF华夏",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -17190,57 +17188,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.157,
-    "change_pct": 1.85,
-    "total_score": 3,
-    "quality_score": 3,
-    "status": "观察名单",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.65
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(47)未超买"
-      ],
-      "macd": {
-        "dif": -0.0048,
-        "dea": -0.0026,
-        "macd": -0.0044
-      },
-      "rsi": 46.9
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5139.8%"
-      ]
-    },
-    "premium": {
-      "score": 1,
-      "detail": [
-        "溢价+0.43%正常"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.164,
-    "ma60": 1.18,
-    "code": "sh562520",
-    "name": "中证1000成长ETF华夏",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
     "price": 1.014,
     "change_pct": 1.3,
     "total_score": 3,
@@ -17296,6 +17243,57 @@
     "warnings": [
       "高溢价+1.10%"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 2.517,
+    "change_pct": 2.19,
+    "total_score": 3,
+    "quality_score": 3,
+    "status": "观察名单",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.29
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(44)未超买"
+      ],
+      "macd": {
+        "dif": -0.0285,
+        "dea": -0.0244,
+        "macd": -0.0082
+      },
+      "rsi": 44.0
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长12115.6%"
+      ]
+    },
+    "premium": {
+      "score": 1,
+      "detail": [
+        "溢价+0.36%正常"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 2.545,
+    "ma60": 2.626,
+    "code": "sz159845",
+    "name": "中证1000ETF华夏",
+    "confirmation": "观察中",
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -18372,11 +18370,11 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.82,
+    "price": 0.823,
     "change_pct": 1.35,
     "total_score": 3,
-    "quality_score": 1,
-    "status": "无信号（K线质量差）",
+    "quality_score": 3,
+    "status": "观察名单",
     "trend": {
       "score": 1,
       "detail": [
@@ -18391,14 +18389,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(23)未超买"
+        "RSI(24)未超买"
       ],
       "macd": {
-        "dif": -0.0224,
+        "dif": -0.0221,
         "dea": -0.0125,
-        "macd": -0.0197
+        "macd": -0.0193
       },
-      "rsi": 23.1
+      "rsi": 24.4
     },
     "fund": {
       "score": 1,
@@ -18413,19 +18411,15 @@
       ]
     },
     "quality": {
-      "score": 1,
-      "warnings": [
-        "长上影"
-      ]
+      "score": 3,
+      "warnings": []
     },
     "ma20": 0.881,
     "ma60": 0.88,
     "code": "sh588200",
     "name": "科创芯片ETF嘉实",
     "confirmation": "观察中",
-    "warnings": [
-      "长上影"
-    ]
+    "warnings": []
   },
   {
     "date": "2026-12-31",
@@ -19152,7 +19146,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.71,
+    "price": 0.707,
     "change_pct": 0.86,
     "total_score": 3,
     "quality_score": 3,
@@ -19171,14 +19165,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(23)未超买"
+        "RSI(22)未超买"
       ],
       "macd": {
-        "dif": -0.0138,
+        "dif": -0.0141,
         "dea": -0.002,
-        "macd": -0.0237
+        "macd": -0.0241
       },
-      "rsi": 23.0
+      "rsi": 21.7
     },
     "fund": {
       "score": 1,
@@ -19769,7 +19763,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.17,
+    "price": 1.171,
     "change_pct": 1.65,
     "total_score": 2,
     "quality_score": 3,
@@ -19789,11 +19783,11 @@
         "RSI(42)未超买"
       ],
       "macd": {
-        "dif": -0.0165,
+        "dif": -0.0164,
         "dea": -0.0154,
-        "macd": -0.0022
+        "macd": -0.002
       },
-      "rsi": 42.0
+      "rsi": 42.4
     },
     "fund": {
       "score": 1,
@@ -19811,7 +19805,7 @@
       "score": 3,
       "warnings": []
     },
-    "ma20": 1.182,
+    "ma20": 1.183,
     "ma60": 1.226,
     "code": "sz159943",
     "name": "深证成指ETF大成",
@@ -20091,62 +20085,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.865,
-    "change_pct": 0.46,
-    "total_score": 2,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 1,
-      "detail": [
-        "MA20上行"
-      ]
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.1
-    },
-    "momentum": {
-      "score": 2,
-      "detail": [
-        "MACD金叉",
-        "RSI(51)未超买"
-      ],
-      "macd": {
-        "dif": -0.0065,
-        "dea": -0.0082,
-        "macd": 0.0035
-      },
-      "rsi": 51.1
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长9412.7%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+0.93%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 0.867,
-    "ma60": 0.904,
-    "code": "sh513320",
-    "name": "港股通新经济ETF易方达",
-    "confirmation": "观察中",
-    "warnings": [
-      "高溢价+0.93%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 0.674,
     "change_pct": -0.3,
     "total_score": 2,
@@ -20199,6 +20137,62 @@
     "confirmation": "观察中",
     "warnings": [
       "高溢价+0.90%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 0.865,
+    "change_pct": 0.46,
+    "total_score": 2,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 1,
+      "detail": [
+        "MA20上行"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.1
+    },
+    "momentum": {
+      "score": 2,
+      "detail": [
+        "MACD金叉",
+        "RSI(51)未超买"
+      ],
+      "macd": {
+        "dif": -0.0065,
+        "dea": -0.0082,
+        "macd": 0.0035
+      },
+      "rsi": 51.1
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长9412.7%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+0.93%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 0.867,
+    "ma60": 0.904,
+    "code": "sh513320",
+    "name": "港股通新经济ETF易方达",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+0.93%"
     ]
   },
   {
@@ -20779,62 +20773,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.182,
-    "change_pct": 2.16,
-    "total_score": 2,
-    "quality_score": 4,
-    "status": "无信号",
-    "trend": {
-      "score": 2,
-      "detail": [
-        "MA20>MA60",
-        "站上MA60"
-      ]
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.95
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(45)未超买"
-      ],
-      "macd": {
-        "dif": 0.0019,
-        "dea": 0.0061,
-        "macd": -0.0084
-      },
-      "rsi": 45.3
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长7166.6%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+0.51%"
-      ]
-    },
-    "quality": {
-      "score": 4,
-      "warnings": []
-    },
-    "ma20": 1.189,
-    "ma60": 1.167,
-    "code": "sz159506",
-    "name": "港股通创新药医疗ETF富国",
-    "confirmation": "观察中",
-    "warnings": [
-      "高溢价+0.51%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 1.31,
     "change_pct": 2.75,
     "total_score": 2,
@@ -20939,6 +20877,62 @@
     "warnings": [
       "冲高回落",
       "长上影"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.182,
+    "change_pct": 2.16,
+    "total_score": 2,
+    "quality_score": 4,
+    "status": "无信号",
+    "trend": {
+      "score": 2,
+      "detail": [
+        "MA20>MA60",
+        "站上MA60"
+      ]
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.95
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(45)未超买"
+      ],
+      "macd": {
+        "dif": 0.0019,
+        "dea": 0.0061,
+        "macd": -0.0084
+      },
+      "rsi": 45.3
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长7166.6%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+0.51%"
+      ]
+    },
+    "quality": {
+      "score": 4,
+      "warnings": []
+    },
+    "ma20": 1.189,
+    "ma60": 1.167,
+    "code": "sz159506",
+    "name": "港股通创新药医疗ETF富国",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+0.51%"
     ]
   },
   {
@@ -21198,57 +21192,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.64,
-    "change_pct": 3.23,
-    "total_score": 2,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.72
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(40)未超买"
-      ],
-      "macd": {
-        "dif": -0.011,
-        "dea": -0.0077,
-        "macd": -0.0066
-      },
-      "rsi": 40.4
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5706.7%"
-      ]
-    },
-    "premium": {
-      "score": 0,
-      "detail": [
-        "折价-0.78%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 0.655,
-    "ma60": 0.665,
-    "code": "sh588790",
-    "name": "科创AIETF博时",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
     "price": 0.855,
     "change_pct": 2.52,
     "total_score": 2,
@@ -21295,6 +21238,57 @@
     "ma60": 0.937,
     "code": "sh588830",
     "name": "科创新能源ETF鹏华",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 0.64,
+    "change_pct": 3.23,
+    "total_score": 2,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.72
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(40)未超买"
+      ],
+      "macd": {
+        "dif": -0.011,
+        "dea": -0.0077,
+        "macd": -0.0066
+      },
+      "rsi": 40.4
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长5706.7%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-0.78%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 0.655,
+    "ma60": 0.665,
+    "code": "sh588790",
+    "name": "科创AIETF博时",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -21351,7 +21345,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.49,
+    "price": 0.489,
     "change_pct": 1.87,
     "total_score": 2,
     "quality_score": 3,
@@ -21373,9 +21367,9 @@
       "macd": {
         "dif": -0.0016,
         "dea": -0.0016,
-        "macd": -0.0
+        "macd": -0.0001
       },
-      "rsi": 50.4
+      "rsi": 50.0
     },
     "fund": {
       "score": 1,
@@ -21453,7 +21447,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.88,
+    "price": 0.879,
     "change_pct": 1.62,
     "total_score": 2,
     "quality_score": 3,
@@ -21470,14 +21464,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(34)未超买"
+        "RSI(33)未超买"
       ],
       "macd": {
         "dif": -0.0218,
         "dea": -0.0177,
-        "macd": -0.0081
+        "macd": -0.0082
       },
-      "rsi": 33.8
+      "rsi": 33.3
     },
     "fund": {
       "score": 1,
@@ -22239,7 +22233,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.8,
+    "price": 0.795,
     "change_pct": 1.4,
     "total_score": 2,
     "quality_score": 3,
@@ -22256,14 +22250,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(27)未超买"
+        "RSI(25)未超买"
       ],
       "macd": {
-        "dif": -0.0232,
+        "dif": -0.0236,
         "dea": -0.0152,
-        "macd": -0.016
+        "macd": -0.0167
       },
-      "rsi": 27.5
+      "rsi": 25.3
     },
     "fund": {
       "score": 1,
@@ -22443,7 +22437,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.79,
+    "price": 0.788,
     "change_pct": 1.29,
     "total_score": 2,
     "quality_score": 3,
@@ -22463,11 +22457,11 @@
         "RSI(25)未超买"
       ],
       "macd": {
-        "dif": -0.0218,
+        "dif": -0.0219,
         "dea": -0.0138,
-        "macd": -0.0159
+        "macd": -0.0162
       },
-      "rsi": 25.5
+      "rsi": 24.5
     },
     "fund": {
       "score": 1,
@@ -22485,61 +22479,10 @@
       "score": 3,
       "warnings": []
     },
-    "ma20": 0.84,
+    "ma20": 0.839,
     "ma60": 0.848,
     "code": "sh512760",
     "name": "芯片ETF国泰",
-    "confirmation": "观察中",
-    "warnings": []
-  },
-  {
-    "date": "2026-12-31",
-    "price": 0.738,
-    "change_pct": 2.64,
-    "total_score": 2,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.89
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(43)未超买"
-      ],
-      "macd": {
-        "dif": -0.0096,
-        "dea": -0.0086,
-        "macd": -0.0021
-      },
-      "rsi": 42.7
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长5910.4%"
-      ]
-    },
-    "premium": {
-      "score": 0,
-      "detail": [
-        "折价-0.94%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 0.744,
-    "ma60": 0.772,
-    "code": "sh512980",
-    "name": "传媒ETF广发",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -22591,6 +22534,57 @@
     "ma60": 1.132,
     "code": "sh515320",
     "name": "电子50ETF华安",
+    "confirmation": "观察中",
+    "warnings": []
+  },
+  {
+    "date": "2026-12-31",
+    "price": 0.738,
+    "change_pct": 2.64,
+    "total_score": 2,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.89
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(43)未超买"
+      ],
+      "macd": {
+        "dif": -0.0096,
+        "dea": -0.0086,
+        "macd": -0.0021
+      },
+      "rsi": 42.7
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长5910.4%"
+      ]
+    },
+    "premium": {
+      "score": 0,
+      "detail": [
+        "折价-0.94%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 0.744,
+    "ma60": 0.772,
+    "code": "sh512980",
+    "name": "传媒ETF广发",
     "confirmation": "观察中",
     "warnings": []
   },
@@ -24172,7 +24166,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.52,
+    "price": 0.517,
     "change_pct": 0.98,
     "total_score": 1,
     "quality_score": 3,
@@ -24191,14 +24185,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(31)未超买"
+        "RSI(29)未超买"
       ],
       "macd": {
-        "dif": -0.0097,
+        "dif": -0.01,
         "dea": -0.0029,
-        "macd": -0.0137
+        "macd": -0.0141
       },
-      "rsi": 30.8
+      "rsi": 29.3
     },
     "fund": {
       "score": 1,
@@ -24217,7 +24211,7 @@
       "warnings": []
     },
     "ma20": 0.553,
-    "ma60": 0.538,
+    "ma60": 0.537,
     "code": "sz159516",
     "name": "半导体设备ETF国泰",
     "confirmation": "观察中",
@@ -24494,59 +24488,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.637,
-    "change_pct": 0.92,
-    "total_score": 0,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.48
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(37)未超买"
-      ],
-      "macd": {
-        "dif": -0.0274,
-        "dea": -0.0272,
-        "macd": -0.0004
-      },
-      "rsi": 37.0
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长4232.9%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+1.99%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.656,
-    "ma60": 1.733,
-    "code": "sz159961",
-    "name": "深100ETF方正富邦",
-    "confirmation": "观察中",
-    "warnings": [
-      "高溢价+1.99%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 1.162,
     "change_pct": 2.38,
     "total_score": 0,
@@ -24596,6 +24537,59 @@
     "confirmation": "观察中",
     "warnings": [
       "高溢价+0.61%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.637,
+    "change_pct": 0.92,
+    "total_score": 0,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.48
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(37)未超买"
+      ],
+      "macd": {
+        "dif": -0.0274,
+        "dea": -0.0272,
+        "macd": -0.0004
+      },
+      "rsi": 37.0
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长4232.9%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+1.99%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.656,
+    "ma60": 1.733,
+    "code": "sz159961",
+    "name": "深100ETF方正富邦",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+1.99%"
     ]
   },
   {
@@ -24706,59 +24700,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.089,
-    "change_pct": 1.02,
-    "total_score": 0,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 1.01
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(41)未超买"
-      ],
-      "macd": {
-        "dif": -0.0077,
-        "dea": -0.0068,
-        "macd": -0.0018
-      },
-      "rsi": 40.8
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长8805.8%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+1.02%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.092,
-    "ma60": 1.104,
-    "code": "sz159226",
-    "name": "中证A500增强ETF国泰",
-    "confirmation": "观察中",
-    "warnings": [
-      "高溢价+1.02%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 1.056,
     "change_pct": 1.05,
     "total_score": 0,
@@ -24808,6 +24749,59 @@
     "confirmation": "观察中",
     "warnings": [
       "高溢价+0.96%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.089,
+    "change_pct": 1.02,
+    "total_score": 0,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 1.01
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(41)未超买"
+      ],
+      "macd": {
+        "dif": -0.0077,
+        "dea": -0.0068,
+        "macd": -0.0018
+      },
+      "rsi": 40.8
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长8805.8%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+1.02%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.092,
+    "ma60": 1.104,
+    "code": "sz159226",
+    "name": "中证A500增强ETF国泰",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+1.02%"
     ]
   },
   {
@@ -25077,10 +25071,10 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.37,
+    "price": 0.372,
     "change_pct": 1.09,
     "total_score": 0,
-    "quality_score": 2,
+    "quality_score": 3,
     "status": "无信号",
     "trend": {
       "score": 0,
@@ -25094,14 +25088,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(37)未超买"
+        "RSI(38)未超买"
       ],
       "macd": {
-        "dif": -0.0161,
-        "dea": -0.0138,
-        "macd": -0.0047
+        "dif": -0.016,
+        "dea": -0.0137,
+        "macd": -0.0044
       },
-      "rsi": 37.1
+      "rsi": 38.1
     },
     "fund": {
       "score": 1,
@@ -25116,7 +25110,7 @@
       ]
     },
     "quality": {
-      "score": 2,
+      "score": 3,
       "warnings": []
     },
     "ma20": 0.397,
@@ -25342,7 +25336,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.96,
+    "price": 0.959,
     "change_pct": 0.1,
     "total_score": 0,
     "quality_score": 3,
@@ -25362,11 +25356,11 @@
         "RSI(10)未超买"
       ],
       "macd": {
-        "dif": -0.03,
+        "dif": -0.0301,
         "dea": -0.0214,
-        "macd": -0.0173
+        "macd": -0.0174
       },
-      "rsi": 10.3
+      "rsi": 9.7
     },
     "fund": {
       "score": 1,
@@ -25716,59 +25710,6 @@
   },
   {
     "date": "2026-12-31",
-    "price": 1.099,
-    "change_pct": 0.55,
-    "total_score": 0,
-    "quality_score": 3,
-    "status": "无信号",
-    "trend": {
-      "score": 0,
-      "detail": []
-    },
-    "volume": {
-      "score": 0,
-      "detail": [],
-      "ratio": 0.93
-    },
-    "momentum": {
-      "score": 1,
-      "detail": [
-        "RSI(24)未超买"
-      ],
-      "macd": {
-        "dif": -0.0331,
-        "dea": -0.0266,
-        "macd": -0.0129
-      },
-      "rsi": 23.8
-    },
-    "fund": {
-      "score": 1,
-      "detail": [
-        "份额增长7075.1%"
-      ]
-    },
-    "premium": {
-      "score": -1,
-      "detail": [
-        "⚠️高溢价+0.83%"
-      ]
-    },
-    "quality": {
-      "score": 3,
-      "warnings": []
-    },
-    "ma20": 1.159,
-    "ma60": 1.22,
-    "code": "sh588320",
-    "name": "双创50增强ETF广发",
-    "confirmation": "观察中",
-    "warnings": [
-      "高溢价+0.83%"
-    ]
-  },
-  {
-    "date": "2026-12-31",
     "price": 0.61,
     "change_pct": 1.84,
     "total_score": 0,
@@ -25871,6 +25812,59 @@
     "confirmation": "观察中",
     "warnings": [
       "高溢价+0.77%"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "price": 1.099,
+    "change_pct": 0.55,
+    "total_score": 0,
+    "quality_score": 3,
+    "status": "无信号",
+    "trend": {
+      "score": 0,
+      "detail": []
+    },
+    "volume": {
+      "score": 0,
+      "detail": [],
+      "ratio": 0.93
+    },
+    "momentum": {
+      "score": 1,
+      "detail": [
+        "RSI(24)未超买"
+      ],
+      "macd": {
+        "dif": -0.0331,
+        "dea": -0.0266,
+        "macd": -0.0129
+      },
+      "rsi": 23.8
+    },
+    "fund": {
+      "score": 1,
+      "detail": [
+        "份额增长7075.1%"
+      ]
+    },
+    "premium": {
+      "score": -1,
+      "detail": [
+        "⚠️高溢价+0.83%"
+      ]
+    },
+    "quality": {
+      "score": 3,
+      "warnings": []
+    },
+    "ma20": 1.159,
+    "ma60": 1.22,
+    "code": "sh588320",
+    "name": "双创50增强ETF广发",
+    "confirmation": "观察中",
+    "warnings": [
+      "高溢价+0.83%"
     ]
   },
   {
@@ -26246,7 +26240,7 @@
   },
   {
     "date": "2026-12-31",
-    "price": 0.74,
+    "price": 0.735,
     "change_pct": 1.38,
     "total_score": 0,
     "quality_score": 3,
@@ -26263,14 +26257,14 @@
     "momentum": {
       "score": 1,
       "detail": [
-        "RSI(28)未超买"
+        "RSI(26)未超买"
       ],
       "macd": {
-        "dif": -0.0197,
-        "dea": -0.0127,
-        "macd": -0.014
+        "dif": -0.0201,
+        "dea": -0.0128,
+        "macd": -0.0146
       },
-      "rsi": 28.1
+      "rsi": 25.7
     },
     "fund": {
       "score": 1,
